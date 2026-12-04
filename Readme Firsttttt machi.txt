@@ -1,4 +1,5 @@
 https://blush-skin-clinic.vercel.app
+https://infomaharajaretail.github.io/
 
 Website created with : React and vite 
 
@@ -82,5 +83,5 @@ ssh -T git@github.com
 git push -u origin main	
 ____________________________
 git add .
-git commit -m "revamped, v1.0"
+git commit -m "new pages js added, v1.1"
 git push
