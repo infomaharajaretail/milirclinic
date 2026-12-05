@@ -1,0 +1,156 @@
+<div class="comparison" data-comparison>
+  <div class="comparison__viewport">
+    <img
+      class="comparison__image"
+      src="https://blushclinic.pages.dev/transformations/acne-after.jpg"
+      alt="After acne treatment"
+      draggable="false"
+    >
+
+    <div class="comparison__before">
+      <img
+        class="comparison__image"
+        src="https://blushclinic.pages.dev/transformations/acne-before.jpg"
+        alt="Before acne treatment"
+        draggable="false"
+      >
+    </div>
+
+    <span class="comparison__label comparison__label--before">Before</span>
+    <span class="comparison__label comparison__label--after">After</span>
+
+    <input
+      class="comparison__range"
+      type="range"
+      min="0"
+      max="100"
+      value="50"
+      aria-label="Compare before and after"
+    >
+
+    <span class="comparison__handle" aria-hidden="true">
+      <span>↔</span>
+    </span>
+  </div>
+</div>
+<style>
+  .comparison {
+  width: 100%;
+  max-width: 600px;
+}
+
+.comparison__viewport {
+  --position: 50%;
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  border-radius: 12px;
+  background: #eee;
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.comparison__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.comparison__viewport > .comparison__image {
+  position: absolute;
+  inset: 0;
+}
+
+.comparison__before {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--position);
+  overflow: hidden;
+  border-right: 2px solid white;
+}
+
+.comparison__before .comparison__image {
+  width: var(--container-width, 600px);
+  max-width: none;
+}
+
+.comparison__label {
+  position: absolute;
+  top: 12px;
+  z-index: 2;
+  padding: 5px 10px;
+  color: white;
+  background: rgb(0 0 0 / 55%);
+  border-radius: 20px;
+  font: 600 12px/1.2 sans-serif;
+  pointer-events: none;
+}
+
+.comparison__label--before {
+  left: 12px;
+}
+
+.comparison__label--after {
+  right: 12px;
+}
+
+.comparison__range {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+}
+
+.comparison__handle {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: var(--position);
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  transform: translate(-50%, -50%);
+  border: 2px solid white;
+  border-radius: 50%;
+  color: #492b3a;
+  background: white;
+  box-shadow: 0 2px 10px rgb(0 0 0 / 25%);
+  pointer-events: none;
+}
+
+.comparison__handle span {
+  font: 700 20px/1 sans-serif;
+}
+</style>
+<script>
+  document.querySelectorAll("[data-comparison]").forEach((comparison) => {
+  const viewport = comparison.querySelector(".comparison__viewport");
+  const beforeImage = comparison.querySelector(
+    ".comparison__before .comparison__image"
+  );
+  const range = comparison.querySelector(".comparison__range");
+
+  function update() {
+    const position = `${range.value}%`;
+    viewport.style.setProperty("--position", position);
+
+    // Keep the clipped "before" image the same width as the viewport,
+    // so the image doesn't shrink when the divider moves.
+    beforeImage.style.setProperty(
+      "--container-width",
+      `${viewport.clientWidth}px`
+    );
+  }
+
+  range.addEventListener("input", update);
+  window.addEventListener("resize", update);
+  update();
+});
+</script>
