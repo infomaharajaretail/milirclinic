@@ -1,13 +1,13 @@
 /* ==========================================================================
-   BLUSH SKIN CLINIC — main.js  (plain JavaScript, no build step)
+   MILIR SKIN & DENTAL CARE — main.js  (plain JavaScript, no build step)
    Works together with Bootstrap 5.2.3's JS bundle (offcanvas, accordion, modal).
    Each feature is a small function at the bottom: delete one and the rest still work.
    ========================================================================== */
 
 /* ---------- SETTINGS: change the clinic's WhatsApp number here ---------- */
 const CLINIC = {
-  name: "Blush Skin Clinic",
-  whatsapp: "919361530960"          // country code + number, no "+" or spaces
+  name: "MILIR Skin & Dental Care",
+  whatsapp: "919361530160"          // country code + number, no "+" or spaces
 };
 
 /* ---------- tiny helpers ---------- */
