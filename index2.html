@@ -55,36 +55,164 @@
 </head>
 
 <!-- SEO SCHEMA -->
-<script type="application/ld+json">
+
+<!-- SEO SCHEMA: MILIR SKIN & DENTAL CARE --><script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalBusiness", "LocalBusiness"],
+  "@type": "MedicalClinic",
+  "@id": "https://milirclinic.com/#clinic",
   "name": "MILIR Skin & Dental Care",
   "alternateName": "Milir Care",
   "url": "https://milirclinic.com/",
-  "description": "Dermatology, skin & cosmetology, oral pathology and dental care clinic.",
-  "telephone": "+91-9361530160",
+  "description": "MILIR Skin & Dental Care (Milir Care) offers dermatology, skin & cosmetology, oral pathology and dental care. Meet Dr. Saranya (Dermatologist) and Dr. Hariganesh (Oral Pathologist). Call +91 93615 30160 for an appointment enquiry.",
+  "telephone": "+919361530160",
   "email": "saranyac56@gmail.com",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "No. 84B, Kamarajar Street, Opposite to Government Girls Higher Secondary School",
+    "addressLocality": "Kanchipuram",
+    "addressRegion": "Tamilnadu",
+    "postalCode": "601502",
     "addressCountry": "IN"
   },
-  "medicalSpecialty": ["Dermatology", "Dentistry"],
+  "medicalSpecialty": [
+    "https://schema.org/Dermatology",
+    "https://schema.org/Dentistry"
+  ],
+  "sameAs": [
+    "https://facebook.com/milirclinic",
+    "https://instagram.com/milirclinic",
+    "https://youtube.com/@milirclinic"
+  ],
   "employee": [
     {
-      "@type": "Physician",
+      "@type": "Person",
+      "@id": "https://milirclinic.com/#dr-saranya",
       "name": "Dr. Saranya",
-      "medicalSpecialty": "Dermatology"
+      "jobTitle": "Dermatologist",
+      "knowsAbout": [
+        "Dermatology",
+        "Skin Care",
+        "Cosmetology"
+      ]
     },
     {
-      "@type": "Dentist",
+      "@type": "Person",
+      "@id": "https://milirclinic.com/#dr-hariganesh",
       "name": "Dr. Hariganesh",
-      "medicalSpecialty": "Oral Pathology"
+      "jobTitle": "Oral Pathologist",
+      "knowsAbout": [
+        "Dentistry",
+        "Oral Pathology"
+      ]
     }
-  ]
+  ],
+  "availableService": [{
+          "@type": "MedicalProcedure",
+          "name": "Chemical Peels"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Laser Treatments"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Laser Hair Reduction"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Botox"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Pico Laser"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Q-Switched Laser"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Dermal Fillers"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Skin Boosters"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Exosome Treatments"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Mole Removal"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Tattoo Removal"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "HydraFacial"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Microneedling"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "PRP / GFC Treatment"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Hair Boosters"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Hair-related Treatments"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Thread Treatments"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Root Canal Treatment"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Full Mouth Rehabilitation"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Dental Implants"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Cosmetic Dentistry"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Teeth Jewellery"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Veneers"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Dental Crowns"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Dentures"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Gum Surgeries"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Pediatric Dental Procedures"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Biopsies"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Histopathological Reports"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Impacted Tooth Procedures"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Jaw Fracture Management"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Digital X-Rays"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Orthodontic Aligners"
+        }]
 }
 </script>
+
+
+
+
 
 <body>
 
@@ -179,7 +307,7 @@
       <!-- Slide 1 -->
       <div class="carousel-item active">
         <img
-          src="https://images.unsplash.com/photo-1530026186672-2cd00ffc50fe?auto=format&amp;fit=crop&amp;w=900&amp;h=600&amp;q=25"
+          src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=25"
           class="d-block w-100"
           alt="MILIR Skin & Dental Care"
           width="900"
@@ -191,7 +319,7 @@
         <div class="banner-content">
           <h2>Expert Care for Skin &amp; Smile</h2>
           <p>Dermatology, Skin &amp; Cosmetology, Oral Pathology &amp; Dental Care</p>
-          <a href="/pages/appointment/" class="btn btn-primary">Book Consultation</a>
+          <a href="https://milirclinic.com/pages/appointment/" class="btn btn-primary">Book Consultation</a>
         </div>
       </div>
 
@@ -201,17 +329,17 @@
         <div class="banner-content">
           <h2>Skin That Feels as Good as It Looks</h2>
           <p>Personalised dermatology care with Dr. Saranya</p>
-          <a href="#contact" class="btn btn-danger">Visit Clinic</a>
+          <a href="https://milirclinic.com/#contact" class="btn btn-danger">Visit Clinic</a>
         </div>
       </div>
 
       <!-- Slide 3 -->
       <div class="carousel-item">
-        <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1600&q=80" loading="lazy" decoding="async" class="d-block w-100" alt="Dental care at MILIR">
+        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=1168" loading="lazy" decoding="async" class="d-block w-100" alt="Dental care at MILIR">
         <div class="banner-content">
           <h2>Complete Dental &amp; Oral Pathology Care</h2>
           <p>Restorative, cosmetic and oral pathology services with Dr. Hariganesh</p>
-          <a href="#dental" class="btn btn-success">Explore Dental Care</a>
+          <a href="https://milirclinic.com/#dental" class="btn btn-success">Explore Dental Care</a>
         </div>
       </div>
 
@@ -363,801 +491,6 @@ section#ratingspecs {
             <a href="tel:+919361530160" class="btn btn-primary border-primary">Call +91 93615 30160</a>
         </div>
     </section>
-<!-- JOTHI CLINIC: SERVICES + HERO SLIDER -->
-<section class="jothi-services-hero" id="services">
-  <div class="container-fluid px-0">
-    <div class="row g-0 align-items-stretch">
-
-      <!-- SERVICES -->
-      <div class="col-12 col-lg-6">
-        <div class="jothi-services-panel">
-          <header class="jothi-services-heading">
-            <h2>What We Treat</h2>
-            <p>Two specialties. One trusted clinic.</p>
-          </header>
-
-          <div class="row g-4">
-            <div class="col-12 col-md-6">
-              <h3>Cardiology</h3>
-              <ul>
-                <li>Consultation</li>
-                <li>ECG</li>
-                <li>Echocardiogram</li>
-                <li>TMT Stress Test</li>
-                <li>Holter Monitoring</li>
-                <li>Angiography &amp; Angioplasty</li>
-              </ul>
-            </div>
-
-            <div class="col-12 col-md-6">
-              <h3>Dermatology &amp; Aesthetics</h3>
-              <ul>
-                <li>Laser Hair Removal</li>
-                <li>Pico Laser &amp; Carbon Peel</li>
-                <li>PRP Hair Treatment</li>
-                <li>GFC Hair Therapy</li>
-                <li>HydraFacial</li>
-                <li>Microneedling</li>
-                <li>Chemical Peeling</li>
-                <li>Tattoo &amp; Mole Removal</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- HERO SLIDER -->
-      <div class="col-12 col-lg-6">
-        <div class="jothi-hero-panel">
-          <div
-            class="jothi-hero"
-            id="jothiServicesHeroSlider"
-            role="region"
-            aria-roledescription="carousel"
-            aria-label="Jothi Heart and Skin Clinic"
-          >
-            <div class="jothi-hero-track">
-
-              <!-- Slide 1 -->
-              <div class="jothi-hero-slide is-active"
-                   role="group"
-                   aria-roledescription="slide"
-                   aria-label="1 of 7">
-                <img
-                  src="https://www.jothiheartandskin.com/images/clinic-photos/jothi-view001.png"
-                  alt="Jothi Heart and Skin Clinic"
-                  fetchpriority="high"
-                  decoding="async"
-                  loading="eager"
-                >
-                <div class="jothi-hero-overlay"></div>
-                <div class="jothi-hero-content">
-                  <div class="jothi-hero-buttons">
-                    <a href="/pages/appointment/" class="jothi-btn jothi-btn-primary">Book Appointment</a>
-                    <a href="#services" class="jothi-btn jothi-btn-outline">Our Services</a>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Slide 2 -->
-              <div class="jothi-hero-slide"
-                   role="group"
-                   aria-roledescription="slide"
-                   aria-label="2 of 7"
-                   aria-hidden="true"
-                   inert>
-                <img
-                  src="https://www.jothiheartandskin.com/images/clinic-photos/ecg.jpeg"
-                  alt="ECG facility at Jothi Heart and Skin Clinic"
-                  loading="lazy"
-                  decoding="async"
-                >
-                <div class="jothi-hero-overlay"></div>
-                <div class="jothi-hero-content">
-                  <div class="jothi-hero-buttons">
-                    <a href="/pages/appointment/" class="jothi-btn jothi-btn-primary">Book Appointment</a>
-                    <a href="#services" class="jothi-btn jothi-btn-outline">Heart Care</a>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Slide 3 -->
-              <div class="jothi-hero-slide"
-                   role="group"
-                   aria-roledescription="slide"
-                   aria-label="3 of 7"
-                   aria-hidden="true"
-                   inert>
-                <img
-                  src="https://www.jothiheartandskin.com/images/clinic-photos/derm.png"
-                  alt="Dermatology care at Jothi Heart and Skin Clinic"
-                  loading="lazy"
-                  decoding="async"
-                >
-                <div class="jothi-hero-overlay"></div>
-                <div class="jothi-hero-content">
-                  <div class="jothi-hero-buttons">
-                    <a href="/pages/appointment/" class="jothi-btn jothi-btn-primary">Book Appointment</a>
-                    <a href="#services" class="jothi-btn jothi-btn-outline">Skin Care</a>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Slide 4 -->
-              <div class="jothi-hero-slide"
-                   role="group"
-                   aria-roledescription="slide"
-                   aria-label="4 of 7"
-                   aria-hidden="true"
-                   inert>
-                <img
-                  src="https://www.jothiheartandskin.com/images/clinic-photos/hydrafacial.png"
-                  alt="HydraFacial treatment"
-                  loading="lazy"
-                  decoding="async"
-                >
-                <div class="jothi-hero-overlay"></div>
-                <div class="jothi-hero-content">
-                  <div class="jothi-hero-buttons">
-                    <a href="/pages/appointment/" class="jothi-btn jothi-btn-primary">Book Appointment</a>
-                    <a href="/pages/photo-gallery/" class="jothi-btn jothi-btn-outline">View Gallery</a>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Slide 5 -->
-              <div class="jothi-hero-slide"
-                   role="group"
-                   aria-roledescription="slide"
-                   aria-label="5 of 7"
-                   aria-hidden="true"
-                   inert>
-                <img
-                  src="https://www.jothiheartandskin.com/images/clinic-photos/jothi-view002.png"
-                  alt="Clinic interior and facilities"
-                  loading="lazy"
-                  decoding="async"
-                >
-                <div class="jothi-hero-overlay"></div>
-                <div class="jothi-hero-content">
-                  <div class="jothi-hero-buttons">
-                    <a href="/pages/appointment/" class="jothi-btn jothi-btn-primary">Book Appointment</a>
-                    <a href="/pages/photo-gallery/" class="jothi-btn jothi-btn-outline">Explore Clinic</a>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Slide 6 -->
-              <div class="jothi-hero-slide"
-                   role="group"
-                   aria-roledescription="slide"
-                   aria-label="6 of 7"
-                   aria-hidden="true"
-                   inert>
-                <img
-                  src="https://www.jothiheartandskin.com/images/clinic-photos/siva-table.png"
-                  alt="Clinic consultation"
-                  loading="lazy"
-                  decoding="async"
-                >
-                <div class="jothi-hero-overlay"></div>
-                <div class="jothi-hero-content">
-                  <div class="jothi-hero-buttons">
-                    <a href="/pages/appointment/" class="jothi-btn jothi-btn-primary">Book Appointment</a>
-                    <a href="#contact" class="jothi-btn jothi-btn-outline">Contact Us</a>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Slide 7 -->
-              <div class="jothi-hero-slide"
-                   role="group"
-                   aria-roledescription="slide"
-                   aria-label="7 of 7"
-                   aria-hidden="true"
-                   inert>
-                <img
-                  src="https://www.jothiheartandskin.com/images/clinic-photos/suresh-table.png"
-                  alt="Medical consultation at Jothi Heart and Skin Clinic"
-                  loading="lazy"
-                  decoding="async"
-                >
-                <div class="jothi-hero-overlay"></div>
-                <div class="jothi-hero-content">
-                  <div class="jothi-hero-buttons">
-                    <a href="/pages/appointment/" class="jothi-btn jothi-btn-primary">Book Appointment</a>
-                    <a href="/pages/photo-gallery/" class="jothi-btn jothi-btn-outline">View Gallery</a>
-                  </div>
-                </div>
-              </div>
-
-            </div>
-
-            <!-- Previous / Next -->
-            <button class="jothi-hero-arrow jothi-hero-prev"
-                    type="button"
-                    aria-label="Previous slide">
-              &#10094;
-            </button>
-
-            <button class="jothi-hero-arrow jothi-hero-next"
-                    type="button"
-                    aria-label="Next slide">
-              &#10095;
-            </button>
-
-            <!-- Single set of slide indicators -->
-            <div class="jothi-hero-indicators" aria-label="Choose a slide">
-              <button type="button" aria-label="Show slide 1" aria-current="true" class="is-active"></button>
-              <button type="button" aria-label="Show slide 2" aria-current="false"></button>
-              <button type="button" aria-label="Show slide 3" aria-current="false"></button>
-              <button type="button" aria-label="Show slide 4" aria-current="false"></button>
-              <button type="button" aria-label="Show slide 5" aria-current="false"></button>
-              <button type="button" aria-label="Show slide 6" aria-current="false"></button>
-              <button type="button" aria-label="Show slide 7" aria-current="false"></button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<style>
-/* =========================================
-   JOTHI SERVICES + HERO
-   All styles are scoped to this section.
-   ========================================= */
-
-.jothi-services-hero,
-.jothi-services-hero * {
-  box-sizing: border-box;
-}
-
-.jothi-services-hero {
-  width: 100%;
-  overflow: hidden;
-  background: #fff;
-}
-
-/* Services panel */
-
-.jothi-services-hero .jothi-services-panel {
-  height: 100%;
-  padding: 45px clamp(20px, 3vw, 48px);
-  background: #fff;
-}
-
-.jothi-services-hero .jothi-services-heading {
-  margin-bottom: 30px;
-  text-align: center;
-}
-
-.jothi-services-hero .jothi-services-heading h2 {
-  margin: 0 0 10px;
-  color: #17354b;
-  font-size: clamp(26px, 2.5vw, 34px);
-  font-weight: 700;
-  line-height: 1.25;
-}
-
-.jothi-services-hero .jothi-services-heading p {
-  margin: 0;
-  color: #555;
-  line-height: 1.6;
-}
-
-.jothi-services-hero .jothi-services-panel h3 {
-  margin: 0 0 15px;
-  color: #087fbd;
-  font-size: 20px;
-  font-weight: 700;
-  line-height: 1.4;
-}
-
-.jothi-services-hero .jothi-services-panel ul {
-  margin: 0;
-  padding-left: 20px;
-}
-
-.jothi-services-hero .jothi-services-panel li {
-  margin-bottom: 10px;
-  line-height: 1.5;
-}
-
-/* Hero container */
-
-.jothi-services-hero .jothi-hero-panel {
-  height: 100%;
-  min-width: 0;
-}
-
-.jothi-services-hero .jothi-hero {
-  position: relative;
-  isolation: isolate;
-  width: 100%;
-  height: 100%;
-  min-height: 520px;
-  overflow: hidden;
-  background: #f5f7fa;
-  font-family: inherit;
-}
-
-.jothi-services-hero .jothi-hero-track {
-  position: absolute;
-  inset: 0;
-}
-
-/* Smooth professional cross-fade */
-.jothi-services-hero .jothi-hero-slide {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  overflow: hidden;
-  visibility: hidden;
-  opacity: 0;
-  pointer-events: none;
-  transition:
-    opacity 400ms ease-in-out,
-    visibility 0s linear 400ms;
-}
-
-.jothi-services-hero .jothi-hero-slide.is-active {
-  z-index: 1;
-  visibility: visible;
-  opacity: 1;
-  pointer-events: auto;
-  transition:
-    opacity 400ms ease-in-out,
-    visibility 0s;
-}
-
-
-.jothi-services-hero .jothi-hero-slide > img {
-  position: absolute;
-  inset: 0;
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  object-position: center;
-}
-
-/* Image readability */
-
-.jothi-services-hero .jothi-hero-overlay {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: linear-gradient(
-    to top,
-    rgba(0, 0, 0, 0.42) 0%,
-    rgba(0, 0, 0, 0.10) 22%,
-    transparent 40%
-  );
-}
-
-/* Bottom action buttons */
-
-.jothi-services-hero .jothi-hero-content {
-  position: absolute;
-  right: 0;
-  bottom: 65px;
-  left: 0;
-  z-index: 2;
-  width: 100%;
-  padding: 0 20px;
-}
-
-.jothi-services-hero .jothi-hero-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-}
-
-.jothi-services-hero .jothi-btn {
-  display: inline-flex;
-  min-height: 46px;
-  align-items: center;
-  justify-content: center;
-  padding: 11px 18px;
-  border: 2px solid transparent;
-  border-radius: 6px;
-  font-size: 14px;
-  font-weight: 700;
-  line-height: 1.35;
-  text-align: center;
-  text-decoration: none;
-  transition: background-color 180ms ease, color 180ms ease,
-    border-color 180ms ease;
-}
-
-.jothi-services-hero .jothi-btn-primary {
-  border-color: #087fbd;
-  color: #fff;
-  background: #087fbd;
-}
-
-.jothi-services-hero .jothi-btn-primary:hover {
-  border-color: #06699e;
-  color: #fff;
-  background: #06699e;
-}
-
-.jothi-services-hero .jothi-btn-outline {
-  border-color: rgba(255, 255, 255, 0.9);
-  color: #fff;
-  background: rgba(0, 0, 0, 0.35);
-}
-
-.jothi-services-hero .jothi-btn-outline:hover {
-  border-color: #fff;
-  color: #17354b;
-  background: #fff;
-}
-
-/* Navigation arrows */
-
-.jothi-services-hero .jothi-hero-arrow {
-  position: absolute;
-  top: 50%;
-  z-index: 5;
-  display: flex;
-  width: 42px;
-  height: 42px;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-  transform: translateY(-50%);
-  border: 1px solid rgba(255, 255, 255, 0.75);
-  border-radius: 50%;
-  color: #fff;
-  background: rgba(0, 0, 0, 0.4);
-  font-size: 18px;
-  cursor: pointer;
-  transition: background-color 180ms ease;
-}
-
-.jothi-services-hero .jothi-hero-arrow:hover {
-  background: rgba(0, 0, 0, 0.75);
-}
-
-.jothi-services-hero .jothi-hero-prev {
-  left: 12px;
-}
-
-.jothi-services-hero .jothi-hero-next {
-  right: 12px;
-}
-
-/* Slide indicators */
-
-.jothi-services-hero .jothi-hero-indicators {
-  position: absolute;
-  bottom: 12px;
-  left: 50%;
-  z-index: 6;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 2px;
-  max-width: calc(100% - 20px);
-  padding: 4px 8px;
-  margin: 0;
-  transform: translateX(-50%);
-  border-radius: 30px;
-  background: rgba(0, 0, 0, 0.24);
-}
-
-.jothi-services-hero .jothi-hero-indicators button {
-  display: flex;
-  width: 25px;
-  height: 28px;
-  flex: 0 0 25px;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  cursor: pointer;
-}
-
-.jothi-services-hero .jothi-hero-indicators button::after {
-  display: block;
-  width: 12px;
-  height: 3px;
-  border-radius: 5px;
-  background: rgba(255, 255, 255, 0.65);
-  content: "";
-  transition: width 180ms ease, background-color 180ms ease;
-}
-
-.jothi-services-hero .jothi-hero-indicators button.is-active::after {
-  width: 20px;
-  background: #fff;
-}
-
-/* Keyboard focus */
-
-.jothi-services-hero .jothi-hero button:focus-visible,
-.jothi-services-hero .jothi-hero a:focus-visible {
-  outline: 3px solid #ffdb70;
-  outline-offset: 3px;
-}
-
-/* Tablet and mobile */
-
-@media (max-width: 991.98px) {
-  .jothi-services-hero .jothi-services-panel {
-    padding: 30px 24px;
-  }
-
-  .jothi-services-hero .jothi-hero {
-    height: 520px;
-    min-height: 0;
-  }
-}
-
-@media (max-width: 600px) {
-  .jothi-services-hero .jothi-services-panel {
-    padding: 28px 20px;
-  }
-
-  .jothi-services-hero .jothi-services-heading {
-    margin-bottom: 25px;
-  }
-
-  .jothi-services-hero .jothi-services-panel h3 {
-    font-size: 19px;
-  }
-
-  .jothi-services-hero .jothi-hero {
-    height: 460px;
-  }
-
-  .jothi-services-hero .jothi-hero-content {
-    bottom: 55px;
-    padding: 0 12px;
-  }
-
-  .jothi-services-hero .jothi-hero-buttons {
-    gap: 8px;
-  }
-
-  .jothi-services-hero .jothi-btn {
-    min-height: 42px;
-    padding: 9px 12px;
-    font-size: 12px;
-  }
-
-  .jothi-services-hero .jothi-hero-arrow {
-    width: 36px;
-    height: 36px;
-    font-size: 16px;
-  }
-
-  .jothi-services-hero .jothi-hero-prev {
-    left: 8px;
-  }
-
-  .jothi-services-hero .jothi-hero-next {
-    right: 8px;
-  }
-}
-
-@media (max-width: 360px) {
-  .jothi-services-hero .jothi-hero {
-    height: 440px;
-  }
-
-  .jothi-services-hero .jothi-btn {
-    padding-right: 9px;
-    padding-left: 9px;
-    font-size: 11px;
-  }
-
-  .jothi-services-hero .jothi-hero-indicators {
-    gap: 0;
-    padding-right: 4px;
-    padding-left: 4px;
-  }
-
-  .jothi-services-hero .jothi-hero-indicators button {
-    width: 23px;
-    flex-basis: 23px;
-  }
-}
-
-/* Respect reduced-motion preferences */
-
-@media (prefers-reduced-motion: reduce) {
-  .jothi-services-hero .jothi-hero-slide,
-  .jothi-services-hero .jothi-btn,
-  .jothi-services-hero .jothi-hero-arrow,
-  .jothi-services-hero .jothi-hero-indicators button::after {
-    transition: none !important;
-  }
-}
-</style>
-
-
-<script>
-(function () {
-  "use strict";
-
-  function initJothiServicesHero() {
-    var hero = document.getElementById("jothiServicesHeroSlider");
-
-    if (!hero || hero.dataset.sliderInitialized === "true") return;
-
-    var slides = Array.from(hero.querySelectorAll(".jothi-hero-slide"));
-    var dots = Array.from(hero.querySelectorAll(".jothi-hero-indicators button"));
-    var previous = hero.querySelector(".jothi-hero-prev");
-    var next = hero.querySelector(".jothi-hero-next");
-
-    if (!slides.length || slides.length !== dots.length || !previous || !next) return;
-
-    hero.dataset.sliderInitialized = "true";
-
-    var current = 0;
-    var timer = null;
-    var interval = 3000;
-    var paused = false;
-    var touchStartX = 0;
-    var touchStartY = 0;
-    var touchStarted = false;
-
-    var reducedMotion = window.matchMedia
-      ? window.matchMedia("(prefers-reduced-motion: reduce)")
-      : null;
-
-    function showSlide(index) {
-      current = (index + slides.length) % slides.length;
-
-      slides.forEach(function (slide, i) {
-        var active = i === current;
-
-        slide.classList.toggle("is-active", active);
-        slide.setAttribute("aria-hidden", String(!active));
-
-        if (active) {
-          slide.removeAttribute("inert");
-        } else {
-          slide.setAttribute("inert", "");
-        }
-      });
-
-      dots.forEach(function (dot, i) {
-        var active = i === current;
-
-        dot.classList.toggle("is-active", active);
-        dot.setAttribute("aria-current", String(active));
-      });
-    }
-
-    function stopAutoplay() {
-      if (timer !== null) {
-        window.clearInterval(timer);
-        timer = null;
-      }
-    }
-
-    function startAutoplay() {
-      stopAutoplay();
-
-      if (
-        paused ||
-        document.hidden ||
-        (reducedMotion && reducedMotion.matches) ||
-        slides.length < 2
-      ) {
-        return;
-      }
-
-      timer = window.setInterval(function () {
-        showSlide(current + 1);
-      }, interval);
-    }
-
-    function goTo(index) {
-      showSlide(index);
-      startAutoplay();
-    }
-
-    previous.addEventListener("click", function () {
-      goTo(current - 1);
-    });
-
-    next.addEventListener("click", function () {
-      goTo(current + 1);
-    });
-
-    dots.forEach(function (dot, index) {
-      dot.addEventListener("click", function () {
-        goTo(index);
-      });
-    });
-
-    hero.addEventListener("mouseenter", function () {
-      paused = true;
-      stopAutoplay();
-    });
-
-    hero.addEventListener("mouseleave", function () {
-      paused = false;
-      startAutoplay();
-    });
-
-    hero.addEventListener("focusin", function () {
-      paused = true;
-      stopAutoplay();
-    });
-
-    hero.addEventListener("focusout", function (event) {
-      if (!hero.contains(event.relatedTarget)) {
-        paused = false;
-        startAutoplay();
-      }
-    });
-
-    hero.addEventListener("touchstart", function (event) {
-      if (!event.changedTouches.length) return;
-
-      touchStartX = event.changedTouches[0].clientX;
-      touchStartY = event.changedTouches[0].clientY;
-      touchStarted = true;
-    }, { passive: true });
-
-    hero.addEventListener("touchend", function (event) {
-      if (!touchStarted || !event.changedTouches.length) return;
-
-      touchStarted = false;
-
-      var deltaX = event.changedTouches[0].clientX - touchStartX;
-      var deltaY = event.changedTouches[0].clientY - touchStartY;
-
-      if (Math.abs(deltaX) > 45 && Math.abs(deltaX) > Math.abs(deltaY)) {
-        goTo(current + (deltaX < 0 ? 1 : -1));
-      }
-    }, { passive: true });
-
-    document.addEventListener("visibilitychange", function () {
-      if (document.hidden) {
-        stopAutoplay();
-      } else {
-        startAutoplay();
-      }
-    });
-
-    if (reducedMotion) {
-      var motionChanged = function () {
-        startAutoplay();
-      };
-
-      if (reducedMotion.addEventListener) {
-        reducedMotion.addEventListener("change", motionChanged);
-      } else if (reducedMotion.addListener) {
-        reducedMotion.addListener(motionChanged);
-      }
-    }
-
-    showSlide(0);
-    startAutoplay();
-  }
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initJothiServicesHero, {
-      once: true
-    });
-  } else {
-    initJothiServicesHero();
-  }
-})();
-</script>
-
 <!-- ALL TREATMENTS -->
 <section id="treatments" class="treatments-section py-5">
   <div class="container">

@@ -55,36 +55,164 @@
 </head>
 
 <!-- SEO SCHEMA -->
-<script type="application/ld+json">
+
+<!-- SEO SCHEMA: MILIR SKIN & DENTAL CARE --><script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["MedicalBusiness", "LocalBusiness"],
+  "@type": "MedicalClinic",
+  "@id": "https://milirclinic.com/#clinic",
   "name": "MILIR Skin & Dental Care",
   "alternateName": "Milir Care",
   "url": "https://milirclinic.com/",
-  "description": "Dermatology, skin & cosmetology, oral pathology and dental care clinic.",
-  "telephone": "+91-9361530160",
+  "description": "MILIR Skin & Dental Care (Milir Care) offers dermatology, skin & cosmetology, oral pathology and dental care. Meet Dr. Saranya (Dermatologist) and Dr. Hariganesh (Oral Pathologist). Call +91 93615 30160 for an appointment enquiry.",
+  "telephone": "+919361530160",
   "email": "saranyac56@gmail.com",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "No. 84B, Kamarajar Street, Opposite to Government Girls Higher Secondary School",
+    "addressLocality": "Kanchipuram",
+    "addressRegion": "Tamilnadu",
+    "postalCode": "601502",
     "addressCountry": "IN"
   },
-  "medicalSpecialty": ["Dermatology", "Dentistry"],
+  "medicalSpecialty": [
+    "https://schema.org/Dermatology",
+    "https://schema.org/Dentistry"
+  ],
+  "sameAs": [
+    "https://facebook.com/milirclinic",
+    "https://instagram.com/milirclinic",
+    "https://youtube.com/@milirclinic"
+  ],
   "employee": [
     {
-      "@type": "Physician",
+      "@type": "Person",
+      "@id": "https://milirclinic.com/#dr-saranya",
       "name": "Dr. Saranya",
-      "medicalSpecialty": "Dermatology"
+      "jobTitle": "Dermatologist",
+      "knowsAbout": [
+        "Dermatology",
+        "Skin Care",
+        "Cosmetology"
+      ]
     },
     {
-      "@type": "Dentist",
+      "@type": "Person",
+      "@id": "https://milirclinic.com/#dr-hariganesh",
       "name": "Dr. Hariganesh",
-      "medicalSpecialty": "Oral Pathology"
+      "jobTitle": "Oral Pathologist",
+      "knowsAbout": [
+        "Dentistry",
+        "Oral Pathology"
+      ]
     }
-  ]
+  ],
+  "availableService": [{
+          "@type": "MedicalProcedure",
+          "name": "Chemical Peels"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Laser Treatments"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Laser Hair Reduction"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Botox"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Pico Laser"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Q-Switched Laser"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Dermal Fillers"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Skin Boosters"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Exosome Treatments"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Mole Removal"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Tattoo Removal"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "HydraFacial"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Microneedling"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "PRP / GFC Treatment"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Hair Boosters"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Hair-related Treatments"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Thread Treatments"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Root Canal Treatment"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Full Mouth Rehabilitation"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Dental Implants"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Cosmetic Dentistry"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Teeth Jewellery"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Veneers"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Dental Crowns"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Dentures"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Gum Surgeries"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Pediatric Dental Procedures"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Biopsies"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Histopathological Reports"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Impacted Tooth Procedures"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Jaw Fracture Management"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Digital X-Rays"
+        },{
+          "@type": "MedicalProcedure",
+          "name": "Orthodontic Aligners"
+        }]
 }
 </script>
+
+
+
+
 
 <body>
 
@@ -179,7 +307,7 @@
       <!-- Slide 1 -->
       <div class="carousel-item active">
         <img
-          src="https://images.unsplash.com/photo-1530026186672-2cd00ffc50fe?auto=format&amp;fit=crop&amp;w=900&amp;h=600&amp;q=25"
+          src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=25"
           class="d-block w-100"
           alt="MILIR Skin & Dental Care"
           width="900"
@@ -191,7 +319,7 @@
         <div class="banner-content">
           <h2>Expert Care for Skin &amp; Smile</h2>
           <p>Dermatology, Skin &amp; Cosmetology, Oral Pathology &amp; Dental Care</p>
-          <a href="/pages/appointment/" class="btn btn-primary">Book Consultation</a>
+          <a href="https://milirclinic.com/pages/appointment/" class="btn btn-primary">Book Consultation</a>
         </div>
       </div>
 
@@ -201,17 +329,17 @@
         <div class="banner-content">
           <h2>Skin That Feels as Good as It Looks</h2>
           <p>Personalised dermatology care with Dr. Saranya</p>
-          <a href="#contact" class="btn btn-danger">Visit Clinic</a>
+          <a href="https://milirclinic.com/#contact" class="btn btn-danger">Visit Clinic</a>
         </div>
       </div>
 
       <!-- Slide 3 -->
       <div class="carousel-item">
-        <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1600&q=80" loading="lazy" decoding="async" class="d-block w-100" alt="Dental care at MILIR">
+        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=1168" loading="lazy" decoding="async" class="d-block w-100" alt="Dental care at MILIR">
         <div class="banner-content">
           <h2>Complete Dental &amp; Oral Pathology Care</h2>
           <p>Restorative, cosmetic and oral pathology services with Dr. Hariganesh</p>
-          <a href="#dental" class="btn btn-success">Explore Dental Care</a>
+          <a href="https://milirclinic.com/#dental" class="btn btn-success">Explore Dental Care</a>
         </div>
       </div>
 
