@@ -1,0 +1,830 @@
+/* =========================
+   GLOBAL CSS
+========================= */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fffaf5;
+    color: #2c2c2c;
+}
+
+h2 {
+    background: #5E4358;
+    border-radius: 5px;
+    line-height: 36px;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #fff !important;
+    padding: 0 1rem;
+    display: inline-block;
+}
+
+section {
+    padding: 60px 0;
+}
+
+img {
+    transition: 0.3s;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.offcanvas {
+    background-color: #111;
+}
+
+.offcanvas .nav-link {
+    color: #fff;
+    font-size: 18px;
+    padding: 10px 0;
+}
+
+/* MAUVE NAVBAR */
+.navbar {
+    background: #5E4358;
+}
+
+.navbar-brand {
+    font-size: 1.2rem;
+}
+
+.brand-text {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 20px;
+}
+
+.navbar .nav-link {
+    color: #fff !important;
+    margin-left: 10px;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: #B993AE !important;
+}
+
+.navbar-toggler {
+    border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255,255,255,1)' stroke-width='2' stroke-linecap='round' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* =========================
+   HERO / CAROUSEL
+========================= */
+.hero {
+    margin-top: 70px;
+}
+
+.hero img {
+    height: 700px;
+    object-fit: cover;
+    filter: brightness(60%);
+}
+
+.hero .carousel-item {
+    height: 60vh;
+    max-height: 500px;
+    transition: transform 1.1s ease;
+}
+
+.hero .carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero .carousel-item::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.1), transparent);
+}
+
+.carousel-caption {
+    bottom: 20%;
+}
+
+.carousel-caption h1 {
+    font-size: 2.8rem;
+    color: #B993AE;
+}
+
+.carousel-caption p {
+    font-size: 1.2rem;
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #fff;
+    opacity: 0.8;
+}
+
+.carousel-indicators .active {
+    background-color: #B993AE;
+    opacity: 1;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.btn-gold {
+    background: linear-gradient(45deg, #5E4358, #B993AE);
+    border: none;
+    color: #fff;
+    font-weight: 600;
+}
+
+/* =========================
+   CARDS / BOXES
+========================= */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.collection-box {
+    padding: 25px;
+    border-radius: 10px;
+    font-weight: 500;
+    background: #5E4358;
+    color: #fff;
+}
+
+.why-box {
+    background: #fff;
+    padding: 20px;
+    border-left: 4px solid #B993AE;
+}
+
+.highlight {
+    font-weight: 700;
+    font-size: 2rem;
+    background: #F1E7E3;
+    color: #5E4358;
+}
+
+/* =========================
+   GALLERY
+========================= */
+.gallery-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.gallery-img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 40px rgba(94, 67, 88, 0.4);
+}
+
+/* =========================
+   CERTIFICATE
+========================= */
+.certificate-box {
+    max-width: 700px;
+    margin: auto;
+    padding: 15px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.certificate-img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    cursor: zoom-in;
+    transition: 0.3s;
+}
+
+.certificate-img:hover {
+    transform: scale(1.03);
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    background: #2E2529;
+    color: #fff;
+}
+
+footer h5 {
+    font-weight: 600;
+}
+
+footer a:hover {
+    color: #B993AE !important;
+}
+
+/* =========================
+   UTILITIES
+========================= */
+.text-warning i {
+    color: #B993AE;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 576px) {
+    .brand-text {
+        font-size: 24px;
+    }
+
+    .navbar-brand img {
+        width: 36px;
+        height: 36px;
+    }
+
+    .navbar-toggler {
+        padding: 4px 6px;
+    }
+
+    .carousel-caption h1 {
+        font-size: 1.2rem;
+    }
+
+    .carousel-caption p {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .gallery-img {
+        height: 180px;
+    }
+
+    .hero .carousel-item {
+        height: 35vh;
+        max-height: 250px;
+    }
+}
+
+.hero img {
+    filter: brightness(105%) contrast(105%) saturate(110%);
+}
+
+.accordion-button {
+    font-weight: 600;
+}
+
+.accordion-button:not(.collapsed) {
+    background: #F1E7E3;
+    color: #2E2529;
+}
+
+.rate-bar {
+    position: relative;
+    z-index: 999;
+    margin-top: 57px;
+    height: 36px;
+    line-height: 36px;
+    font-family: Figtree-Medium, sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #fff !important;
+    padding: 0 1rem;
+    background: #2E2529;
+}
+
+/* icons */
+.social-icons i {
+    transition: transform 0.3s, text-shadow 0.3s, filter 0.3s;
+    cursor: pointer;
+}
+.social-icons i:hover {
+    transform: scale(1.3);
+    filter: drop-shadow(0 0 8px rgba(255,255,255,0.8));
+}
+
+/* back to top */
+#backToTop {
+    position: fixed;
+    bottom: 90px;
+    right: 20px;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+}
+
+#backToTop.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+#backToTop:hover {
+    background-color: #5E4358;
+    color: #fff;
+}
+
+.jhs-pages-image {
+    max-height: 450px;
+    object-fit: cover;
+}
+
+/* ==================================================
+   MILIR SKIN & DENTAL CARE
+   Design System
+   Bootstrap 5.2.3 compatible
+================================================== */
+
+:root {
+    --clinic-navy: #5E4358;
+    --clinic-blue: #7A5C73;
+    --clinic-teal: #B993AE;
+    --clinic-teal-dark: #8A6B85;
+    --clinic-text: #2E2529;
+    --clinic-muted: #75686E;
+    --clinic-background: #FBF7F3;
+    --clinic-white: #FFFFFF;
+    --clinic-border: #E4D6D0;
+
+    --clinic-radius: 16px;
+    --clinic-shadow:
+        0 8px 28px rgba(94, 67, 88, 0.08);
+
+    --clinic-shadow-hover:
+        0 14px 36px rgba(94, 67, 88, 0.14);
+}
+
+/* Base */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    margin: 0;
+    color: var(--clinic-text);
+    background: var(--clinic-white);
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    transition: color 0.2s ease;
+}
+
+section {
+    scroll-margin-top: 85px;
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--clinic-navy);
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.025em;
+}
+
+h2 {
+    margin-bottom: 16px;
+    font-size: clamp(1.35rem, 3vw, 2.35rem);
+}
+
+h3 {
+    font-size: clamp(1.15rem, 2vw, 1.45rem);
+}
+
+p {
+    color: var(--clinic-text);
+}
+
+.text-muted {
+    color: var(--clinic-muted) !important;
+}
+
+/* Consistent buttons */
+.btn-custom,
+.btn-primary,
+.appointment-submit {
+    border: 1px solid transparent;
+    border-radius: 10px;
+    padding: 11px 22px;
+    color: var(--clinic-white);
+    background: var(--clinic-blue);
+    font-weight: 600;
+    box-shadow: none;
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.btn-custom:hover,
+.btn-primary:hover,
+.appointment-submit:hover {
+    color: var(--clinic-white);
+    background: var(--clinic-teal-dark);
+    border-color: transparent;
+    transform: translateY(-1px);
+    box-shadow: 0 7px 18px rgba(94, 67, 88, 0.18);
+}
+
+.btn-danger {
+    background: var(--clinic-blue);
+    border-color: var(--clinic-blue);
+}
+
+.btn-success {
+    background: var(--clinic-teal-dark);
+    border-color: var(--clinic-teal-dark);
+}
+
+/* Section backgrounds */
+#about {
+    padding: 72px 0;
+    color: var(--clinic-white) !important;
+}
+
+#about h2,
+#about p {
+    color: var(--clinic-white);
+}
+
+#about .lead {
+    max-width: 760px;
+    margin: 20px auto 0;
+    font-size: 1.08rem;
+    line-height: 1.9;
+}
+
+#services,
+#treatments,
+#doctors {
+    padding-top: 76px;
+    padding-bottom: 76px;
+}
+
+#services {
+    background: var(--clinic-white);
+}
+
+#services h4 {
+    margin-bottom: 18px;
+    color: var(--clinic-blue);
+}
+
+#services ul {
+    padding-left: 20px;
+}
+
+#services li {
+    padding: 5px 0;
+}
+
+/* Treatment cards */
+.treatments-section {
+    background: var(--clinic-background);
+}
+
+.treatment-card {
+    height: 100%;
+    overflow: hidden;
+    background: var(--clinic-white);
+    border: 1px solid var(--clinic-border);
+    border-radius: var(--clinic-radius);
+    box-shadow: var(--clinic-shadow);
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.treatment-card-link {
+    color: inherit;
+    text-decoration: none;
+}
+
+.treatment-card-link:hover .treatment-card,
+.treatment-card-link:focus-visible .treatment-card {
+    border-color: #B993AE;
+    box-shadow: var(--clinic-shadow-hover);
+    transform: translateY(-4px);
+}
+
+.treatment-image {
+    overflow: hidden;
+    background: #F1E7E3;
+}
+
+.treatment-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.treatment-card-link:hover .treatment-image img {
+    transform: scale(1.035);
+}
+
+.treatment-card-body {
+    padding: 20px;
+}
+
+.treatment-card-body h3 {
+    color: var(--clinic-navy);
+    font-size: 1.05rem;
+}
+
+.treatment-card-body p {
+    color: var(--clinic-muted);
+    font-size: 0.88rem;
+    line-height: 1.75;
+}
+
+.treatment-link {
+    color: var(--clinic-blue);
+    font-weight: 600;
+}
+
+.treatment-card-link:focus-visible {
+    outline: 3px solid var(--clinic-teal);
+    outline-offset: 4px;
+    border-radius: var(--clinic-radius);
+}
+
+/* Doctor profiles */
+.doctor-section {
+    background: #FBF7F3;
+}
+
+.doctor-box {
+    height: 100%;
+    padding: 24px;
+    background: var(--clinic-white);
+    border: 1px solid var(--clinic-border);
+    border-radius: var(--clinic-radius);
+    box-shadow: var(--clinic-shadow);
+    transition: box-shadow 0.2s ease;
+}
+
+.doctor-box:hover {
+    box-shadow: var(--clinic-shadow-hover);
+}
+
+.doctor-left img {
+    display: block;
+    max-width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.doctor-right h3 {
+    margin-bottom: 8px;
+    color: var(--clinic-navy);
+}
+
+.doctor-right h5 {
+    color: var(--clinic-blue);
+    font-size: 0.88rem;
+    line-height: 1.7;
+}
+
+.doctor-right p {
+    color: var(--clinic-muted);
+    font-size: 0.9rem;
+}
+
+.doctor-right a:not(.btn) {
+    color: var(--clinic-blue);
+    font-weight: 600;
+}
+
+/* Ratings and testimonials */
+#ratingspecs {
+    color: var(--clinic-white);
+    background-attachment: scroll !important;
+}
+
+#ratingspecs h3,
+#ratingspecs p {
+    color: inherit;
+}
+
+#testimonialCarousel .card {
+    border: 1px solid var(--clinic-border);
+    border-radius: var(--clinic-radius);
+    box-shadow: var(--clinic-shadow);
+}
+
+#testimonialCarousel .card p {
+    line-height: 1.85;
+}
+
+/* FAQs */
+.accordion-item {
+    margin-bottom: 10px;
+    overflow: hidden;
+    border: 1px solid var(--clinic-border) !important;
+    border-radius: 12px !important;
+}
+
+.accordion-button {
+    padding: 18px 20px;
+    color: var(--clinic-navy);
+    background: var(--clinic-white);
+    font-weight: 600;
+}
+
+.accordion-button:not(.collapsed) {
+    color: var(--clinic-blue);
+    background: #F1E7E3;
+    box-shadow: none;
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 3px rgba(94, 67, 88, 0.14);
+}
+
+.accordion-body {
+    color: var(--clinic-muted);
+    line-height: 1.8;
+}
+
+/* SEO content */
+#seo-keywords {
+    background: var(--clinic-background) !important;
+}
+
+#seo-keywords .bg-white {
+    border: 1px solid var(--clinic-border);
+    box-shadow: var(--clinic-shadow) !important;
+}
+
+#seo-keywords h2,
+#seo-keywords h3 {
+    color: var(--clinic-navy);
+}
+
+#seo-keywords p,
+#seo-keywords li {
+    line-height: 1.85;
+}
+
+/* Contact */
+#contact {
+    margin: 48px auto !important;
+    max-width: 1100px;
+    padding: 40px 16px;
+    background: var(--clinic-white);
+    border: 1px solid var(--clinic-border) !important;
+    border-radius: var(--clinic-radius) !important;
+}
+
+#contact a {
+    color: var(--clinic-blue);
+}
+
+#contact p {
+    line-height: 1.9;
+}
+
+/* Appointment form */
+.appointment-section {
+    background: var(--clinic-background);
+}
+
+.appointment-card {
+    border: 1px solid var(--clinic-border);
+    border-radius: 20px;
+    box-shadow: var(--clinic-shadow);
+}
+
+.appointment-header {
+    background: var(--clinic-navy);
+}
+
+.appointment-submit {
+    background: var(--clinic-teal-dark);
+}
+
+.clinic-input .form-control:focus,
+.clinic-input .form-select:focus,
+.clinic-textarea:focus {
+    border-color: var(--clinic-teal);
+    box-shadow: 0 0 0 3px rgba(94, 67, 88, 0.13);
+}
+
+/* Footer */
+footer {
+    background: #2E2529;
+}
+
+footer h5,
+footer .text-warning {
+    color: #B993AE !important;
+}
+
+footer p,
+footer li,
+footer .text-secondary {
+    color: #E4D6D0 !important;
+}
+
+footer a {
+    transition: color 0.2s ease;
+}
+
+footer a:hover {
+    color: #B993AE !important;
+}
+
+footer ul {
+    padding-left: 18px;
+}
+
+footer li {
+    margin-bottom: 7px;
+}
+
+/* Floating action buttons */
+#backToTop {
+    position: fixed;
+    right: 24px;
+    bottom: 88px;
+    z-index: 1030;
+    display: none;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+}
+
+#backToTop.show {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 767.98px) {
+    #about {
+        padding: 52px 0;
+    }
+
+    #services,
+    #treatments,
+    #doctors {
+        padding-top: 48px;
+        padding-bottom: 48px;
+    }
+
+    .doctor-box {
+        gap: 16px;
+    }
+
+    #contact {
+        margin: 24px 12px !important;
+        padding: 30px 12px;
+    }
+
+    footer {
+        font-size: 0.88rem;
+    }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

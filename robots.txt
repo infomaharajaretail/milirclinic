@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://milirclinic.com/sitemap.xml
+Sitemap: https://www.milirclinic.com/sitemap.xml
