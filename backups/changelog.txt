@@ -1,4 +1,5 @@
-########
+
+########milir-007
 18:29 14 December 2026
 1.oldway 11ty           	C:\Users\achab\Downloads\milirclinic-11ty 
 2.newway browserclaude  	C:\Users\achab\Downloads\milir-claude-dev.websiteinfo@gmail.com\milirclinic-zipfile-v001\milirclinic-11ty
@@ -8,7 +9,7 @@ autopagecreateservices.json=1json=for all services pages,DEVELOPMENT_RULES.md,DE
 Note:
 3.claudeterminal built is Missing some of 2.newway browserclaude like auto built all pages from jsons
 2.newway browserclaude is Missing some of 3.claudeterminal built like auto built all pages from jsons,sitemap links,seo page links.
-##############
+____________
 18:28 14 December 2026
 Now i copied 2.newway browserclaude [Missing some of 3.claudeterminal built like auto built all pages from jsons,sitemap links,seo page links,IMAGES]
 C:\Users\achab\Downloads\milir-claude-dev.websiteinfo@gmail.com\milirclinic-zipfile-v001\milirclinic-11ty\_site
@@ -22,3 +23,9 @@ am still trying to mix/combine below 2 features later:
 root effect from backups\milir-007
 no images,no autopagecreateservices.json,buggy sitemap links and seo pages urls.
 demo pages are added inside demos folder
+
+########milir-008
+17:38 21 December 2026
+This was output of hybrid version 001 of claude browser and claude terminal :
+C:\Users\achab\Downloads\milir-claude-dev.websiteinfo@gmail.com\milirclinic-zipfile-v001\milirclinic-11ty with 
+project 4[C:\Users\achab\Downloads\terminal-demo-project\project4] as _reference_version1_oldproject4

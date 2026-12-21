@@ -6,13 +6,15 @@ MILIR Skin & Dental Care (Milir Care) is a clinic with 2 departments: Dermatolog
 
 ## Contact
 - Phone / WhatsApp: +91 93615 30160
-- Email: info@milirclinic.com
-- Address: No. 84B, Kamarajar Street, Opposite to Government Girls Higher Secondary School, Tamil Nadu - 631502
+- Email: saranyac56@gmail.com
+- Address: No. 84B, Kamarajar Street, Opposite to Government Girls Higher Secondary School
 - Appointments: https://milirclinic.com/pages/appointment/
 
 ## Doctors
-- Dr. Saranya (MBBS, DDVL), Dermatologist, 14 years of experience. Profile: https://milirclinic.com/pages/our-doctors/#dr-saranya
-- Dr. Hariganesh (MDS), Oral Pathologist, 15 years of experience. Profile: https://milirclinic.com/pages/our-doctors/#dr-hariganesh
+- Dr. Saranya (MBBS, DDVL), Dermatologist, 14 years of experience. Profile: https://milirclinic.com/pages/doctors/dr-saranya/
+- Dr. Hariganesh (MDS), Oral Pathologist, 15 years of experience. Profile: https://milirclinic.com/pages/doctors/dr-hariganesh/
+
+## Branches
 
 ## Departments
 - [Dermatology, Skin & Cosmetology](https://milirclinic.com/pages/seo/services/dermatology-skin-cosmetology/): Medical and cosmetic skin care, hair treatments and aesthetic procedures, with consultations by a dermatologist.
