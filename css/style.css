@@ -211,11 +211,16 @@ footer a:hover { color: var(--brand-accent) !important; }
 @media (max-width: 575.98px) { .footer-service-list { columns: 1; } }
 .social-icons a { display: inline-block; transition: transform 0.3s; }
 .social-icons a:hover { transform: scale(1.25); }
-.whatsapp-float { position: fixed; left: 62px; bottom: 15px; z-index: 1040; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; color: var(--clinic-white); background: var(--clinic-success); box-shadow: 0 6px 20px rgba(0, 0, 0, 0.16); font-size: 1.25rem; text-decoration: none; }
-.whatsapp-float:hover { color: var(--clinic-white); background: var(--clinic-danger); }
+.whatsapp-float { position: fixed; left: 62px; bottom: 15px; z-index: 1040; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; color: var(--clinic-white); background: #106F50; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.16); font-size: 1.25rem; text-decoration: none; }
+.whatsapp-float:hover { color: var(--clinic-white); background: #106F50; }
 .call-float { z-index: 1040; }
 #backToTop { position: fixed; bottom: 90px; left: 20px; z-index: 999; display: flex; align-items: center; justify-content: center; width: 50px; height: 50px; border-radius: 50%; opacity: 0; pointer-events: none; transition: opacity 0.4s ease; }
 #backToTop.show { opacity: 1; pointer-events: auto; }
 
 /* Mobile: hide hero arrows (swipe + dots remain) so they never cover the text */
 @media (max-width: 767.98px) { .hero-banner .carousel-control-prev, .hero-banner .carousel-control-next { display: none; } }
+
+/* custom starts here */
+.carousel-item.hero-slide.hero-slide--derm {
+    background-image: url(https://images.unsplash.com/photo-1439792675105-701e6a4ab6f0?q=80&w=1173&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D);
+}
