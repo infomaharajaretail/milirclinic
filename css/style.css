@@ -214,7 +214,7 @@ footer a:hover { color: var(--brand-accent) !important; }
 .whatsapp-float { position: fixed; left: 62px; bottom: 15px; z-index: 1040; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; color: var(--clinic-white); background: var(--clinic-success); box-shadow: 0 6px 20px rgba(0, 0, 0, 0.16); font-size: 1.25rem; text-decoration: none; }
 .whatsapp-float:hover { color: var(--clinic-white); background: var(--clinic-danger); }
 .call-float { z-index: 1040; }
-#backToTop { position: fixed; bottom: 90px; right: 20px; z-index: 999; display: flex; align-items: center; justify-content: center; width: 50px; height: 50px; border-radius: 50%; opacity: 0; pointer-events: none; transition: opacity 0.4s ease; }
+#backToTop { position: fixed; bottom: 90px; left: 20px; z-index: 999; display: flex; align-items: center; justify-content: center; width: 50px; height: 50px; border-radius: 50%; opacity: 0; pointer-events: none; transition: opacity 0.4s ease; }
 #backToTop.show { opacity: 1; pointer-events: auto; }
 
 /* Mobile: hide hero arrows (swipe + dots remain) so they never cover the text */

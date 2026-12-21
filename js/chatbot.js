@@ -12,6 +12,9 @@
   try { cfg = JSON.parse(cfgEl.textContent); } catch (e) { return; }
 
   var started = false, replyTimer;
+  var greeting = document.getElementById("clinicBotGreeting");
+  var greetingDismissed = false;
+  var greetingTimer;
   var MENU = "start";
 
   function icon(cls) { var i = document.createElement("i"); i.className = "bi " + cls; i.setAttribute("aria-hidden", "true"); return i; }
@@ -117,11 +120,46 @@
   }
 
   function open() {
-    panel.classList.add("is-open"); launcher.setAttribute("aria-expanded", "true");
-    if (!started) { started = true; start(); }
+  window.clearTimeout(greetingTimer);
+  if (greeting) greeting.classList.add("is-hidden");
+
+  panel.classList.add("is-open");
+  launcher.setAttribute("aria-expanded", "true");
+
+  if (!started) {
+    started = true;
+    start();
   }
+  if (closeBtn) closeBtn.focus();
+  }
+
   function close() { panel.classList.remove("is-open"); launcher.setAttribute("aria-expanded", "false"); launcher.focus(); }
   launcher.addEventListener("click", function () { panel.classList.contains("is-open") ? close() : open(); });
   closeBtn.addEventListener("click", close);
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && panel.classList.contains("is-open")) close(); });
+
+  if (greeting) {
+    greetingTimer = window.setTimeout(function () {
+      if (!greetingDismissed && !panel.classList.contains("is-open")) {
+        greeting.classList.remove("is-hidden");
+      }
+    }, 5000);
+
+    greeting.addEventListener("click", function (event) {
+      event.stopPropagation();
+
+      if (event.target.closest("#clinicBotGreetingClose")) {
+        greetingDismissed = true;
+        greeting.classList.add("is-hidden");
+        window.clearTimeout(greetingTimer);
+        return;
+      }
+
+      greetingDismissed = true;
+      greeting.classList.add("is-hidden");
+      window.clearTimeout(greetingTimer);
+      open();
+    });
+  }
+
 })();

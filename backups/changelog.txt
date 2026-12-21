@@ -29,3 +29,6 @@ demo pages are added inside demos folder
 This was output of hybrid version 001 of claude browser and claude terminal :
 C:\Users\achab\Downloads\milir-claude-dev.websiteinfo@gmail.com\milirclinic-zipfile-v001\milirclinic-11ty with 
 project 4[C:\Users\achab\Downloads\terminal-demo-project\project4] as _reference_version1_oldproject4
+
+20:54 21 December 2026
+milir-009 was in root,hi chatbot feature added,some css changed,appoitnment form timings changed.
