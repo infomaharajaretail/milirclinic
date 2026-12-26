@@ -1,0 +1,80 @@
+# robots.txt for https://milirclinic.com
+# Search engines and AI crawlers are welcome to read all public pages.
+
+User-agent: *
+Allow: /
+Disallow: /debug-pages.html
+
+User-agent: GPTBot
+Allow: /
+Disallow: /debug-pages.html
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /debug-pages.html
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /debug-pages.html
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /debug-pages.html
+
+User-agent: Claude-User
+Allow: /
+Disallow: /debug-pages.html
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /debug-pages.html
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /debug-pages.html
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /debug-pages.html
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /debug-pages.html
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /debug-pages.html
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /debug-pages.html
+
+User-agent: CCBot
+Allow: /
+Disallow: /debug-pages.html
+
+User-agent: Bingbot
+Allow: /
+Disallow: /debug-pages.html
+
+User-agent: Googlebot
+Allow: /
+Disallow: /debug-pages.html
+
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /debug-pages.html
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /debug-pages.html
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /debug-pages.html
+
+User-agent: meta-externalagent
+Allow: /
+Disallow: /debug-pages.html
+
+Sitemap: https://milirclinic.com/sitemap.xml

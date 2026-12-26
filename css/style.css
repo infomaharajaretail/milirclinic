@@ -211,8 +211,8 @@ footer a:hover { color: var(--brand-accent) !important; }
 @media (max-width: 575.98px) { .footer-service-list { columns: 1; } }
 .social-icons a { display: inline-block; transition: transform 0.3s; }
 .social-icons a:hover { transform: scale(1.25); }
-.whatsapp-float { position: fixed; left: 62px; bottom: 15px; z-index: 1040; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; color: var(--clinic-white); background: #106F50; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.16); font-size: 1.25rem; text-decoration: none; }
-.whatsapp-float:hover { color: var(--clinic-white); background: #106F50; }
+.whatsapp-float { position: fixed; left: 62px; bottom: 15px; z-index: 1040; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; color: var(--clinic-white); background: var(--clinic-success); box-shadow: 0 6px 20px rgba(0, 0, 0, 0.16); font-size: 1.25rem; text-decoration: none; }
+.whatsapp-float:hover { color: var(--clinic-white); background: var(--clinic-success); }
 .call-float { z-index: 1040; }
 #backToTop { position: fixed; bottom: 90px; left: 20px; z-index: 999; display: flex; align-items: center; justify-content: center; width: 50px; height: 50px; border-radius: 50%; opacity: 0; pointer-events: none; transition: opacity 0.4s ease; }
 #backToTop.show { opacity: 1; pointer-events: auto; }
@@ -223,4 +223,45 @@ footer a:hover { color: var(--brand-accent) !important; }
 /* custom starts here */
 .carousel-item.hero-slide.hero-slide--derm {
     background-image: url(https://images.unsplash.com/photo-1439792675105-701e6a4ab6f0?q=80&w=1173&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D);
+}
+
+/* Smart internal links - default */
+a.smart-link {
+    color: var(--clinic-blue);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: rgba(14, 106, 124, 0.45);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+a.smart-link:hover {
+    color: var(--clinic-teal-dark);
+    text-decoration-color: var(--clinic-teal-dark);
+}
+
+/* Smart links inside dark service hero */
+.service-hero a.smart-link {
+    color: var(--clinic-white);
+    text-decoration-color: rgba(255, 255, 255, 0.75);
+    background: rgba(255, 255, 255, 0.12);
+    padding: 2px 5px;
+    border-radius: 4px;
+}
+
+.service-hero a.smart-link:hover {
+    color: var(--clinic-teal-dark);
+    background: var(--clinic-white);
+    text-decoration: none;
+}
+/*  */
+.btn-success-custom {
+    background: #106F50;
+    border-color: #106F50;
+}
+
+.whatsapp-float-custom {
+  background: #106F50;
+    /* background: #25D366; */
 }

@@ -136,7 +136,7 @@
           <li class="nav-item"><a class="nav-link" href="/#about">About</a></li>
           <li class="nav-item"><a class="nav-link" href="/#services">Services</a></li>
           <li class="nav-item"><a class="nav-link" href="/#treatments">Treatments</a></li>
-          <li class="nav-item"><a class="nav-link" href="/#doctors">Doctors</a></li>
+          <li class="nav-item"><a class="nav-link" href="/pages/our-doctors/">Doctors</a></li>
           <li class="nav-item"><a class="nav-link" href="/pages/seo/blog/">Guides</a></li>
           <li class="nav-item"><a class="nav-link" href="/#contact">Contact</a></li>
         </ul>
@@ -156,11 +156,37 @@
   </ol>
 </nav>
 <article class="container py-4 py-lg-5 page-content">
-  <header class="service-hero">
-    <div class="container"><div class="doctor-avatar" role="img" aria-label="Dr. Saranya">DS</div><h1>Dr. Saranya</h1>
-      <p class="doctor-quals">MBBS, DDVL</p>
-      <p class="doctor-role">Dermatologist</p><p><i class="bi bi-hospital me-1" aria-hidden="true"></i> Dermatology, Skin & Cosmetology</p></div>
-  </header>
+<header class="service-hero-custom">
+  <div class="container">
+
+    <div class="d-flex flex-column flex-md-row align-items-center gap-3 gap-md-4 text-center text-md-start">
+
+      <!-- Doctor image / avatar -->
+      <div class="flex-shrink-0"><div class="doctor-avatar rounded-circle d-flex align-items-center justify-content-center"
+               role="img"
+               aria-label="Dr. Saranya">
+            DS
+          </div></div>
+
+      <!-- Doctor details -->
+      <div class="flex-grow-1">
+        <h1>Dr. Saranya</h1>
+
+        <p class="doctor-quals mb-1">
+          MBBS, DDVL
+        </p>
+
+        <p class="doctor-role mb-2">
+          Dermatologist
+        </p><p class="mb-0">
+            <i class="bi bi-hospital me-1" aria-hidden="true"></i>
+            Dermatology, Skin & Cosmetology
+          </p></div>
+
+    </div>
+
+  </div>
+</header>
 
   <div class="container py-4">
     <section class="mb-5">
@@ -169,220 +195,226 @@
     </section><section class="mb-5 border-top pt-3">
       <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
         <div>
-          <h2 class="mb-0">Services17s</h2>
+          <h2 class="mb-0">Dermatology & Skin</h2>
           <p class="text-muted small mb-0">Treatments in Dermatology, Skin & Cosmetology that Dr. Saranya may be involved with.</p>
         </div>
-        <a href="/pages/seo/services/dermatology-skin-cosmetology/" class="btn btn-sm btn-outline-secondary">View all Dermatology & Skin services →</a>
+        <a href="/pages/seo/services/dermatology-skin-cosmetology/" class="btn btn-sm btn-outline-primary">View all Dermatology & Skin (17 Services) →</a>
       </div>
+        
       <div class="row g-4">
-        <div class="col-6 col-lg-4">
-          <a href="/pages/chemical-peels/" class="service-card-link" aria-label="Chemical Peels: view treatment information">
-            <div class="service-card h-100">
-              <div class="service-icon" aria-hidden="true"><i class="bi bi-droplet"></i></div>
-              <div class="service-card-body">
-                <h5 class="service-title">Chemical Peels</h5>
-                <p class="service-text">Exfoliating peels selected after a skin assessment.</p>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <a href="/pages/chemical-peels/" class="treatment-card-link" aria-label="Chemical Peels: view treatment information">
+            <div class="treatment-card h-100">
+              <div class="treatment-icon" aria-hidden="true"><i class="bi bi-droplet"></i></div>
+              <div class="treatment-card-body">
+                <h4 class="treatment-title">Chemical Peels</h4>
+                <p>Exfoliating peels selected after a skin assessment.</p>
+                <span class="treatment-link">View Treatment <span aria-hidden="true">→</span></span>
               </div>
-              <span class="service-link">View treatment <span aria-hidden="true">→</span></span>
             </div>
           </a>
         </div>
-        <div class="col-6 col-lg-4">
-          <a href="/pages/laser-treatments/" class="service-card-link" aria-label="Laser Treatments: view treatment information">
-            <div class="service-card h-100">
-              <div class="service-icon" aria-hidden="true"><i class="bi bi-lightning-charge"></i></div>
-              <div class="service-card-body">
-                <h5 class="service-title">Laser Treatments</h5>
-                <p class="service-text">Light-based treatments planned around your skin type.</p>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <a href="/pages/laser-treatments/" class="treatment-card-link" aria-label="Laser Treatments: view treatment information">
+            <div class="treatment-card h-100">
+              <div class="treatment-icon" aria-hidden="true"><i class="bi bi-lightning-charge"></i></div>
+              <div class="treatment-card-body">
+                <h4 class="treatment-title">Laser Treatments</h4>
+                <p>Light-based treatments planned around your skin type.</p>
+                <span class="treatment-link">View Treatment <span aria-hidden="true">→</span></span>
               </div>
-              <span class="service-link">View treatment <span aria-hidden="true">→</span></span>
             </div>
           </a>
         </div>
-        <div class="col-6 col-lg-4">
-          <a href="/pages/laser-hair-reduction/" class="service-card-link" aria-label="Laser Hair Reduction: view treatment information">
-            <div class="service-card h-100">
-              <div class="service-icon" aria-hidden="true"><i class="bi bi-lightning"></i></div>
-              <div class="service-card-body">
-                <h5 class="service-title">Laser Hair Reduction</h5>
-                <p class="service-text">Gradual reduction of unwanted hair over a series of sessions.</p>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <a href="/pages/laser-hair-reduction/" class="treatment-card-link" aria-label="Laser Hair Reduction: view treatment information">
+            <div class="treatment-card h-100">
+              <div class="treatment-icon" aria-hidden="true"><i class="bi bi-lightning"></i></div>
+              <div class="treatment-card-body">
+                <h4 class="treatment-title">Laser Hair Reduction</h4>
+                <p>Gradual reduction of unwanted hair over a series of sessions.</p>
+                <span class="treatment-link">View Treatment <span aria-hidden="true">→</span></span>
               </div>
-              <span class="service-link">View treatment <span aria-hidden="true">→</span></span>
             </div>
           </a>
         </div>
-        <div class="col-6 col-lg-4">
-          <a href="/pages/botox/" class="service-card-link" aria-label="Botox: view treatment information">
-            <div class="service-card h-100">
-              <div class="service-icon" aria-hidden="true"><i class="bi bi-emoji-smile"></i></div>
-              <div class="service-card-body">
-                <h5 class="service-title">Botox</h5>
-                <p class="service-text">Prescription injections used to soften expression lines.</p>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <a href="/pages/botox/" class="treatment-card-link" aria-label="Botox: view treatment information">
+            <div class="treatment-card h-100">
+              <div class="treatment-icon" aria-hidden="true"><i class="bi bi-emoji-smile"></i></div>
+              <div class="treatment-card-body">
+                <h4 class="treatment-title">Botox</h4>
+                <p>Prescription injections used to soften expression lines.</p>
+                <span class="treatment-link">View Treatment <span aria-hidden="true">→</span></span>
               </div>
-              <span class="service-link">View treatment <span aria-hidden="true">→</span></span>
             </div>
           </a>
         </div>
-        <div class="col-6 col-lg-4">
-          <a href="/pages/pico-laser/" class="service-card-link" aria-label="Pico Laser: view treatment information">
-            <div class="service-card h-100">
-              <div class="service-icon" aria-hidden="true"><i class="bi bi-brightness-high"></i></div>
-              <div class="service-card-body">
-                <h5 class="service-title">Pico Laser</h5>
-                <p class="service-text">Picosecond laser technology for pigment-related concerns.</p>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <a href="/pages/pico-laser/" class="treatment-card-link" aria-label="Pico Laser: view treatment information">
+            <div class="treatment-card h-100">
+              <div class="treatment-icon" aria-hidden="true"><i class="bi bi-brightness-high"></i></div>
+              <div class="treatment-card-body">
+                <h4 class="treatment-title">Pico Laser</h4>
+                <p>Picosecond laser technology for pigment-related concerns.</p>
+                <span class="treatment-link">View Treatment <span aria-hidden="true">→</span></span>
               </div>
-              <span class="service-link">View treatment <span aria-hidden="true">→</span></span>
             </div>
           </a>
         </div>
-        <div class="col-6 col-lg-4">
-          <a href="/pages/q-switched-laser/" class="service-card-link" aria-label="Q-Switched Laser: view treatment information">
-            <div class="service-card h-100">
-              <div class="service-icon" aria-hidden="true"><i class="bi bi-lightning-charge-fill"></i></div>
-              <div class="service-card-body">
-                <h5 class="service-title">Q-Switched Laser</h5>
-                <p class="service-text">Nanosecond laser used for certain pigment and tattoo concerns.</p>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <a href="/pages/q-switched-laser/" class="treatment-card-link" aria-label="Q-Switched Laser: view treatment information">
+            <div class="treatment-card h-100">
+              <div class="treatment-icon" aria-hidden="true"><i class="bi bi-lightning-charge-fill"></i></div>
+              <div class="treatment-card-body">
+                <h4 class="treatment-title">Q-Switched Laser</h4>
+                <p>Nanosecond laser used for certain pigment and tattoo concerns.</p>
+                <span class="treatment-link">View Treatment <span aria-hidden="true">→</span></span>
               </div>
-              <span class="service-link">View treatment <span aria-hidden="true">→</span></span>
             </div>
           </a>
         </div>
-        <div class="col-6 col-lg-4">
-          <a href="/pages/dermal-fillers/" class="service-card-link" aria-label="Dermal Fillers: view treatment information">
-            <div class="service-card h-100">
-              <div class="service-icon" aria-hidden="true"><i class="bi bi-droplet-half"></i></div>
-              <div class="service-card-body">
-                <h5 class="service-title">Dermal Fillers</h5>
-                <p class="service-text">Injectable gels used to add volume or contour.</p>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <a href="/pages/dermal-fillers/" class="treatment-card-link" aria-label="Dermal Fillers: view treatment information">
+            <div class="treatment-card h-100">
+              <div class="treatment-icon" aria-hidden="true"><i class="bi bi-droplet-half"></i></div>
+              <div class="treatment-card-body">
+                <h4 class="treatment-title">Dermal Fillers</h4>
+                <p>Injectable gels used to add volume or contour.</p>
+                <span class="treatment-link">View Treatment <span aria-hidden="true">→</span></span>
               </div>
-              <span class="service-link">View treatment <span aria-hidden="true">→</span></span>
             </div>
           </a>
         </div>
-        <div class="col-6 col-lg-4">
-          <a href="/pages/skin-boosters/" class="service-card-link" aria-label="Skin Boosters: view treatment information">
-            <div class="service-card h-100">
-              <div class="service-icon" aria-hidden="true"><i class="bi bi-droplet-fill"></i></div>
-              <div class="service-card-body">
-                <h5 class="service-title">Skin Boosters</h5>
-                <p class="service-text">Injectable hydration treatments aimed at skin quality.</p>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <a href="/pages/skin-boosters/" class="treatment-card-link" aria-label="Skin Boosters: view treatment information">
+            <div class="treatment-card h-100">
+              <div class="treatment-icon" aria-hidden="true"><i class="bi bi-droplet-fill"></i></div>
+              <div class="treatment-card-body">
+                <h4 class="treatment-title">Skin Boosters</h4>
+                <p>Injectable hydration treatments aimed at skin quality.</p>
+                <span class="treatment-link">View Treatment <span aria-hidden="true">→</span></span>
               </div>
-              <span class="service-link">View treatment <span aria-hidden="true">→</span></span>
             </div>
           </a>
         </div>
-        <div class="col-6 col-lg-4">
-          <a href="/pages/exosome-treatments/" class="service-card-link" aria-label="Exosome Treatments: view treatment information">
-            <div class="service-card h-100">
-              <div class="service-icon" aria-hidden="true"><i class="bi bi-stars"></i></div>
-              <div class="service-card-body">
-                <h5 class="service-title">Exosome Treatments</h5>
-                <p class="service-text">A newer skin and hair approach: ask about the product and evidence.</p>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <a href="/pages/exosome-treatments/" class="treatment-card-link" aria-label="Exosome Treatments: view treatment information">
+            <div class="treatment-card h-100">
+              <div class="treatment-icon" aria-hidden="true"><i class="bi bi-stars"></i></div>
+              <div class="treatment-card-body">
+                <h4 class="treatment-title">Exosome Treatments</h4>
+                <p>A newer skin and hair approach: ask about the product and evidence.</p>
+                <span class="treatment-link">View Treatment <span aria-hidden="true">→</span></span>
               </div>
-              <span class="service-link">View treatment <span aria-hidden="true">→</span></span>
             </div>
           </a>
         </div>
-        <div class="col-6 col-lg-4">
-          <a href="/pages/mole-removal/" class="service-card-link" aria-label="Mole Removal: view treatment information">
-            <div class="service-card h-100">
-              <div class="service-icon" aria-hidden="true"><i class="bi bi-circle"></i></div>
-              <div class="service-card-body">
-                <h5 class="service-title">Mole Removal</h5>
-                <p class="service-text">Assessment first, then a removal method suited to the mole.</p>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <a href="/pages/mole-removal/" class="treatment-card-link" aria-label="Mole Removal: view treatment information">
+            <div class="treatment-card h-100">
+              <div class="treatment-icon" aria-hidden="true"><i class="bi bi-circle"></i></div>
+              <div class="treatment-card-body">
+                <h4 class="treatment-title">Mole Removal</h4>
+                <p>Assessment first, then a removal method suited to the mole.</p>
+                <span class="treatment-link">View Treatment <span aria-hidden="true">→</span></span>
               </div>
-              <span class="service-link">View treatment <span aria-hidden="true">→</span></span>
             </div>
           </a>
         </div>
-        <div class="col-6 col-lg-4">
-          <a href="/pages/tattoo-removal/" class="service-card-link" aria-label="Tattoo Removal: view treatment information">
-            <div class="service-card h-100">
-              <div class="service-icon" aria-hidden="true"><i class="bi bi-eraser"></i></div>
-              <div class="service-card-body">
-                <h5 class="service-title">Tattoo Removal</h5>
-                <p class="service-text">Laser-based fading or removal of tattoo ink over several sessions.</p>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <a href="/pages/tattoo-removal/" class="treatment-card-link" aria-label="Tattoo Removal: view treatment information">
+            <div class="treatment-card h-100">
+              <div class="treatment-icon" aria-hidden="true"><i class="bi bi-eraser"></i></div>
+              <div class="treatment-card-body">
+                <h4 class="treatment-title">Tattoo Removal</h4>
+                <p>Laser-based fading or removal of tattoo ink over several sessions.</p>
+                <span class="treatment-link">View Treatment <span aria-hidden="true">→</span></span>
               </div>
-              <span class="service-link">View treatment <span aria-hidden="true">→</span></span>
             </div>
           </a>
         </div>
-        <div class="col-6 col-lg-4">
-          <a href="/pages/hydrafacial/" class="service-card-link" aria-label="HydraFacial: view treatment information">
-            <div class="service-card h-100">
-              <div class="service-icon" aria-hidden="true"><i class="bi bi-moisture"></i></div>
-              <div class="service-card-body">
-                <h5 class="service-title">HydraFacial</h5>
-                <p class="service-text">A multi-step facial that cleanses, exfoliates and hydrates.</p>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <a href="/pages/hydrafacial/" class="treatment-card-link" aria-label="HydraFacial: view treatment information">
+            <div class="treatment-card h-100">
+              <div class="treatment-icon" aria-hidden="true"><i class="bi bi-moisture"></i></div>
+              <div class="treatment-card-body">
+                <h4 class="treatment-title">HydraFacial</h4>
+                <p>A multi-step facial that cleanses, exfoliates and hydrates.</p>
+                <span class="treatment-link">View Treatment <span aria-hidden="true">→</span></span>
               </div>
-              <span class="service-link">View treatment <span aria-hidden="true">→</span></span>
             </div>
           </a>
         </div>
-        <div class="col-6 col-lg-4">
-          <a href="/pages/microneedling/" class="service-card-link" aria-label="Microneedling: view treatment information">
-            <div class="service-card h-100">
-              <div class="service-icon" aria-hidden="true"><i class="bi bi-pin-angle"></i></div>
-              <div class="service-card-body">
-                <h5 class="service-title">Microneedling</h5>
-                <p class="service-text">Fine needling to encourage the skin’s own renewal process.</p>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <a href="/pages/microneedling/" class="treatment-card-link" aria-label="Microneedling: view treatment information">
+            <div class="treatment-card h-100">
+              <div class="treatment-icon" aria-hidden="true"><i class="bi bi-pin-angle"></i></div>
+              <div class="treatment-card-body">
+                <h4 class="treatment-title">Microneedling</h4>
+                <p>Fine needling to encourage the skin’s own renewal process.</p>
+                <span class="treatment-link">View Treatment <span aria-hidden="true">→</span></span>
               </div>
-              <span class="service-link">View treatment <span aria-hidden="true">→</span></span>
             </div>
           </a>
         </div>
-        <div class="col-6 col-lg-4">
-          <a href="/pages/prp-gfc-hair-treatment/" class="service-card-link" aria-label="PRP / GFC Treatment: view treatment information">
-            <div class="service-card h-100">
-              <div class="service-icon" aria-hidden="true"><i class="bi bi-droplet-half"></i></div>
-              <div class="service-card-body">
-                <h5 class="service-title">PRP / GFC Treatment</h5>
-                <p class="service-text">Platelet-based treatments discussed for hair thinning.</p>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <a href="/pages/prp-gfc-hair-treatment/" class="treatment-card-link" aria-label="PRP / GFC Treatment: view treatment information">
+            <div class="treatment-card h-100">
+              <div class="treatment-icon" aria-hidden="true"><i class="bi bi-droplet-half"></i></div>
+              <div class="treatment-card-body">
+                <h4 class="treatment-title">PRP / GFC Treatment</h4>
+                <p>Platelet-based treatments discussed for hair thinning.</p>
+                <span class="treatment-link">View Treatment <span aria-hidden="true">→</span></span>
               </div>
-              <span class="service-link">View treatment <span aria-hidden="true">→</span></span>
             </div>
           </a>
         </div>
-        <div class="col-6 col-lg-4">
-          <a href="/pages/hair-boosters/" class="service-card-link" aria-label="Hair Boosters: view treatment information">
-            <div class="service-card h-100">
-              <div class="service-icon" aria-hidden="true"><i class="bi bi-person-fill"></i></div>
-              <div class="service-card-body">
-                <h5 class="service-title">Hair Boosters</h5>
-                <p class="service-text">Supportive scalp treatments used alongside a hair-care plan.</p>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <a href="/pages/hair-boosters/" class="treatment-card-link" aria-label="Hair Boosters: view treatment information">
+            <div class="treatment-card h-100">
+              <div class="treatment-icon" aria-hidden="true"><i class="bi bi-person-fill"></i></div>
+              <div class="treatment-card-body">
+                <h4 class="treatment-title">Hair Boosters</h4>
+                <p>Supportive scalp treatments used alongside a hair-care plan.</p>
+                <span class="treatment-link">View Treatment <span aria-hidden="true">→</span></span>
               </div>
-              <span class="service-link">View treatment <span aria-hidden="true">→</span></span>
             </div>
           </a>
         </div>
-        <div class="col-6 col-lg-4">
-          <a href="/pages/hair-related-treatments/" class="service-card-link" aria-label="Hair-related Treatments: view treatment information">
-            <div class="service-card h-100">
-              <div class="service-icon" aria-hidden="true"><i class="bi bi-person-lines-fill"></i></div>
-              <div class="service-card-body">
-                <h5 class="service-title">Hair-related Treatments</h5>
-                <p class="service-text">Assessment and care for hair fall, thinning and scalp concerns.</p>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <a href="/pages/hair-related-treatments/" class="treatment-card-link" aria-label="Hair-related Treatments: view treatment information">
+            <div class="treatment-card h-100">
+              <div class="treatment-icon" aria-hidden="true"><i class="bi bi-person-lines-fill"></i></div>
+              <div class="treatment-card-body">
+                <h4 class="treatment-title">Hair-related Treatments</h4>
+                <p>Assessment and care for hair fall, thinning and scalp concerns.</p>
+                <span class="treatment-link">View Treatment <span aria-hidden="true">→</span></span>
               </div>
-              <span class="service-link">View treatment <span aria-hidden="true">→</span></span>
             </div>
           </a>
         </div>
-        <div class="col-6 col-lg-4">
-          <a href="/pages/thread-treatments/" class="service-card-link" aria-label="Thread Treatments: view treatment information">
-            <div class="service-card h-100">
-              <div class="service-icon" aria-hidden="true"><i class="bi bi-bezier2"></i></div>
-              <div class="service-card-body">
-                <h5 class="service-title">Thread Treatments</h5>
-                <p class="service-text">Absorbable threads used to lift and support the skin.</p>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <a href="/pages/thread-treatments/" class="treatment-card-link" aria-label="Thread Treatments: view treatment information">
+            <div class="treatment-card h-100">
+              <div class="treatment-icon" aria-hidden="true"><i class="bi bi-bezier2"></i></div>
+              <div class="treatment-card-body">
+                <h4 class="treatment-title">Thread Treatments</h4>
+                <p>Absorbable threads used to lift and support the skin.</p>
+                <span class="treatment-link">View Treatment <span aria-hidden="true">→</span></span>
               </div>
-              <span class="service-link">View treatment <span aria-hidden="true">→</span></span>
             </div>
           </a>
         </div>
       </div>
     </section><section class="mb-5 border-top pt-3">
       <h2>Practice locations</h2>
-      <p class="text-muted small">No branch information recorded. Contact the clinic for practice locations.</p>
+      <ul class="list-unstyled"><li class="mb-3">
+          <h6 class="mb-1">Blush Skin Clinic Kanchipuram</h6>
+          <p class="text-muted small mb-1">No. 179/1, Thirucholai Street, Kanchipuram, Tamilnadu 631501</p><p class="text-muted small mb-1"><i class="bi bi-telephone me-1" aria-hidden="true"></i> <a href="tel:+919361530160">+919361530160</a></p><p class="text-muted small mb-0"><i class="bi bi-map me-1" aria-hidden="true"></i> <a href="https://maps.app.goo.gl/t9amKTj8TT1xTXDz7" target="_blank" rel="noopener noreferrer">Open in Google Maps</a></p><a href="/pages/branches/blush-clinic-kanchipuram/" class="btn btn-sm btn-primary" aria-label="View more details about Blush Skin Clinic Kanchipuram">
+            View more <span aria-hidden="true">→</span>
+          </a>
+        </li></ul>
     </section><section class="mb-5 border-top pt-3">
       <h2>Book an appointment with Dr. Saranya</h2>
       <hr class="m-0"> <section id="contactform" class="appointment-section"> <div class="container py-5">
@@ -945,8 +977,8 @@
       </p>
     </div>
   </div>
-  <a href="https://wa.me/919361530160?text=Hello%20Milir%20Care%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Chat with MILIR Skin &amp; Dental Care on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
-  <a href="tel:+919361530160" class="btn btn-success position-fixed bottom-0 start-0 m-3 d-md-none call-float" aria-label="Call MILIR Skin &amp; Dental Care"><i class="bi bi-telephone-fill" aria-hidden="true"></i></a>
+  <a href="https://wa.me/919361530160?text=Hello%20Milir%20Care%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" class="whatsapp-float whatsapp-float-custom" aria-label="Chat with MILIR Skin &amp; Dental Care on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+  <a href="tel:+919361530160" class="btn btn-success position-fixed bottom-0 start-0 m-3 d-md-none call-float btn-success-custom" aria-label="Call MILIR Skin &amp; Dental Care"><i class="bi bi-telephone-fill" aria-hidden="true"></i></a>
   <button id="backToTop" class="btn btn-primary shadow" type="button" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
 </footer>
 
