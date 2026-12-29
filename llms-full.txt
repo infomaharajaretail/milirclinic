@@ -2,7 +2,7 @@
 
 > MILIR Skin & Dental Care offers dermatology, skin & cosmetology, dental care and oral pathology services, with consultations by a dermatologist and an oral pathologist.
 
-Website: https://milirclinic.com/
+Website: https://www.milirclinic.com/
 Phone / WhatsApp: +91 93615 30160
 Email: info@milirclinic.com
 Address: No. 84B, Kamarajar Street, Opposite to Government Girls Higher Secondary School
@@ -17,7 +17,7 @@ Dr. Hariganesh is an oral pathologist (MDS) with 15 years of experience, associa
 
 
 # Department: Dermatology, Skin & Cosmetology
-URL: https://milirclinic.com/pages/seo/services/dermatology-skin-cosmetology/
+URL: https://www.milirclinic.com/pages/seo/services/dermatology-skin-cosmetology/
 
 Dermatology, Skin & Cosmetology at MILIR Skin & Dental Care covers medical skin care and cosmetic procedures, grouped into skin treatments, hair care and aesthetic procedures. Each treatment page explains the basics so you can prepare questions for your consultation.
 - Treatments are chosen after a consultation, because skin type, medical history, medicines and expectations all affect what is suitable.
@@ -35,7 +35,7 @@ A: No. Outcomes depend on skin type, the condition being treated and how the ski
 
 
 ## Chemical Peels
-URL: https://milirclinic.com/pages/chemical-peels/
+URL: https://www.milirclinic.com/pages/chemical-peels/
 
 A chemical peel applies an exfoliating solution to the skin so the outer layers shed and fresh skin appears. Peels vary in strength, and the right type depends on your skin and the concern being treated.
 
@@ -67,7 +67,7 @@ A: It depends on the concern and the peel type. Some plans use a series of sessi
 
 
 ## Laser Treatments
-URL: https://milirclinic.com/pages/laser-treatments/
+URL: https://www.milirclinic.com/pages/laser-treatments/
 
 Laser treatments use focused light energy to target specific structures in the skin, such as pigment or hair follicles. Different lasers suit different concerns, so a medical assessment comes first.
 
@@ -99,7 +99,7 @@ A: Many laser treatments are planned as a series of sessions. The number depends
 
 
 ## Laser Hair Reduction
-URL: https://milirclinic.com/pages/laser-hair-reduction/
+URL: https://www.milirclinic.com/pages/laser-hair-reduction/
 
 Laser hair reduction uses light energy absorbed by the pigment in hair so that the follicle is damaged and hair growth gradually slows. It is called reduction because hair growth is lessened, not always eliminated.
 
@@ -130,7 +130,7 @@ A: Waxing and plucking remove the hair root that the laser targets, so you are u
 
 
 ## Botox
-URL: https://milirclinic.com/pages/botox/
+URL: https://www.milirclinic.com/pages/botox/
 
 Botox is a brand of botulinum toxin, a prescription medicine injected in small amounts to relax specific muscles. It is commonly discussed for lines caused by repeated facial expressions, and its effect is temporary.
 
@@ -161,7 +161,7 @@ A: The look depends on the dose and placement. Discuss your goals openly so the 
 
 
 ## Pico Laser
-URL: https://milirclinic.com/pages/pico-laser/
+URL: https://www.milirclinic.com/pages/pico-laser/
 
 A Pico laser delivers energy in extremely short picosecond pulses. These pulses are used to break up pigment and are discussed for certain pigmentation concerns and for tattoo ink.
 
@@ -192,7 +192,7 @@ A: Often a series is planned. The number depends on the concern and your skin’
 
 
 ## Q-Switched Laser
-URL: https://milirclinic.com/pages/q-switched-laser/
+URL: https://www.milirclinic.com/pages/q-switched-laser/
 
 A Q-switched laser produces very short, high-energy pulses that break up pigment in the skin. It is commonly used for selected pigmented lesions and for tattoo ink.
 
@@ -223,7 +223,7 @@ A: Usually some redness or crusting for a short period, but this varies. You wil
 
 
 ## Dermal Fillers
-URL: https://milirclinic.com/pages/dermal-fillers/
+URL: https://www.milirclinic.com/pages/dermal-fillers/
 
 Dermal fillers are injectable gels placed under the skin to add volume, soften folds or refine contours. Many are based on hyaluronic acid, and the effect is temporary.
 
@@ -254,7 +254,7 @@ A: Some fillers, such as those based on hyaluronic acid, can be dissolved. Ask w
 
 
 ## Skin Boosters
-URL: https://milirclinic.com/pages/skin-boosters/
+URL: https://www.milirclinic.com/pages/skin-boosters/
 
 Skin boosters are injectable treatments placed in the skin to improve hydration and overall skin quality. They are different from fillers because they are not used mainly to add volume.
 
@@ -285,7 +285,7 @@ A: This depends on your skin and the product, and the doctor will suggest a plan
 
 
 ## Exosome Treatments
-URL: https://milirclinic.com/pages/exosome-treatments/
+URL: https://www.milirclinic.com/pages/exosome-treatments/
 
 Exosome treatments use tiny vesicles released by cells, applied to skin or the scalp, often together with procedures such as microneedling. It is a developing area, so it helps to ask the doctor about the specific product and the evidence behind it.
 
@@ -316,7 +316,7 @@ A: Sometimes. The doctor may suggest combining it with a procedure such as micro
 
 
 ## Mole Removal
-URL: https://milirclinic.com/pages/mole-removal/
+URL: https://www.milirclinic.com/pages/mole-removal/
 
 Mole removal starts with examining the mole to decide whether it can be treated cosmetically or needs further evaluation. Any mole that changes in size, shape, colour or begins to bleed should be examined by a doctor.
 
@@ -347,7 +347,7 @@ A: A mark or scar is possible and varies with the method and the person. The doc
 
 
 ## Tattoo Removal
-URL: https://milirclinic.com/pages/tattoo-removal/
+URL: https://www.milirclinic.com/pages/tattoo-removal/
 
 Tattoo removal commonly uses laser energy that breaks tattoo ink into smaller particles which the body gradually clears. Several sessions spaced weeks apart are typical, and results depend on the tattoo and the person.
 
@@ -377,7 +377,7 @@ A: Sessions are usually spaced several weeks apart so the skin can recover, but 
 
 
 ## HydraFacial
-URL: https://milirclinic.com/pages/hydrafacial/
+URL: https://www.milirclinic.com/pages/hydrafacial/
 
 HydraFacial is a multi-step facial treatment that typically combines cleansing, exfoliation, extraction and hydration in a single session. HydraFacial is a trademark of its respective owner.
 
@@ -408,7 +408,7 @@ A: Not always. Active skin conditions or recent treatments may affect suitabilit
 
 
 ## Microneedling
-URL: https://milirclinic.com/pages/microneedling/
+URL: https://www.milirclinic.com/pages/microneedling/
 
 Microneedling uses a device with very fine needles to make tiny controlled punctures in the skin. The skin’s natural healing response is then relied on to improve texture over a series of sessions.
 
@@ -439,7 +439,7 @@ A: Skin changes happen gradually after a series of sessions, and individual resu
 
 
 ## PRP / GFC Treatment
-URL: https://milirclinic.com/pages/prp-gfc-hair-treatment/
+URL: https://www.milirclinic.com/pages/prp-gfc-hair-treatment/
 
 PRP (platelet-rich plasma) and GFC (growth factor concentrate) are treatments prepared from your own blood and injected into the scalp. They are discussed for certain types of hair thinning, and results vary.
 
@@ -469,7 +469,7 @@ A: Response varies and it is not suitable for every cause of hair loss, so a pro
 
 
 ## Hair Boosters
-URL: https://milirclinic.com/pages/hair-boosters/
+URL: https://www.milirclinic.com/pages/hair-boosters/
 
 Hair boosters are supportive treatments delivered to the scalp as part of a hair-care plan. The ingredients and method can vary, so it is worth asking the doctor exactly what is used.
 
@@ -500,7 +500,7 @@ A: The schedule depends on the product and your case, and the doctor will outlin
 
 
 ## Hair-related Treatments
-URL: https://milirclinic.com/pages/hair-related-treatments/
+URL: https://www.milirclinic.com/pages/hair-related-treatments/
 
 Hair-related treatments start with working out why a hair or scalp problem is occurring. Causes can include nutrition, hormones, stress, medicines, scalp conditions and genetics.
 
@@ -531,7 +531,7 @@ A: It depends on the cause and the individual. The doctor can discuss realistic 
 
 
 ## Thread Treatments
-URL: https://milirclinic.com/pages/thread-treatments/
+URL: https://www.milirclinic.com/pages/thread-treatments/
 
 Thread treatments place fine, dissolvable threads under the skin to lift or support tissue and stimulate the skin’s own response. The effect is temporary and the threads are absorbed over time.
 
@@ -562,7 +562,7 @@ A: Some swelling and bruising are common for a few days. Ask about activity and 
 
 
 # Department: Dental Care & Oral Pathology
-URL: https://milirclinic.com/pages/seo/services/dental-care-oral-pathology/
+URL: https://www.milirclinic.com/pages/seo/services/dental-care-oral-pathology/
 
 Dental Care & Oral Pathology at MILIR Skin & Dental Care brings routine and restorative dentistry together with oral pathology services such as biopsies and histopathological reports. Each service page explains the basics before you visit.
 - Most dental treatment plans start with an examination and, where needed, imaging such as digital X-rays.
@@ -580,7 +580,7 @@ A: Pediatric dental procedures are listed among the clinic's services. Call the 
 
 
 ## Root Canal Treatment
-URL: https://milirclinic.com/pages/root-canal-treatment/
+URL: https://www.milirclinic.com/pages/root-canal-treatment/
 
 Root canal treatment removes infected or inflamed tissue from inside a tooth, cleans the canals and seals them. It aims to save a tooth that might otherwise need to be removed.
 
@@ -611,7 +611,7 @@ A: Often, yes, particularly for back teeth. The dentist will tell you what is ad
 
 
 ## Full Mouth Rehabilitation
-URL: https://milirclinic.com/pages/full-mouth-rehabilitation/
+URL: https://www.milirclinic.com/pages/full-mouth-rehabilitation/
 
 Full mouth rehabilitation is a carefully planned set of treatments to restore function and appearance across many or all teeth. It may combine different procedures depending on what each tooth and the gums need.
 
@@ -642,7 +642,7 @@ A: It depends on the complexity of the plan. The dentist will explain the expect
 
 
 ## Dental Implants
-URL: https://milirclinic.com/pages/dental-implants/
+URL: https://www.milirclinic.com/pages/dental-implants/
 
 A dental implant is a small post placed in the jawbone to replace a missing tooth root. A crown, bridge or denture is then attached to it. Treatment usually takes place in stages over several months.
 
@@ -673,7 +673,7 @@ A: Implant treatment is usually staged to allow healing, and the total time vari
 
 
 ## Cosmetic Dentistry
-URL: https://milirclinic.com/pages/cosmetic-dentistry/
+URL: https://www.milirclinic.com/pages/cosmetic-dentistry/
 
 Cosmetic dentistry covers treatments chosen mainly to improve how teeth look. Options offered at the clinic include veneers, crowns, teeth jewellery and orthodontic aligners, depending on your needs.
 
@@ -704,7 +704,7 @@ A: Yes, a dental check-up is usually the first step, because underlying problems
 
 
 ## Teeth Jewellery
-URL: https://milirclinic.com/pages/teeth-jewellery/
+URL: https://www.milirclinic.com/pages/teeth-jewellery/
 
 Teeth jewellery is a small decorative piece, such as a gem, attached to the surface of a tooth with dental adhesive. It is a cosmetic add-on and can usually be removed by a dental professional.
 
@@ -734,7 +734,7 @@ A: It varies by person and habits such as eating and brushing. The dentist can g
 
 
 ## Veneers
-URL: https://milirclinic.com/pages/veneers/
+URL: https://www.milirclinic.com/pages/veneers/
 
 Veneers are thin shells of tooth-coloured material bonded to the front surface of a tooth. They are used to change the shape, colour or alignment appearance of teeth.
 
@@ -765,7 +765,7 @@ A: Not everyone. Decay, gum disease or heavy grinding may need attention first.
 
 
 ## Dental Crowns
-URL: https://milirclinic.com/pages/dental-crowns/
+URL: https://www.milirclinic.com/pages/dental-crowns/
 
 A dental crown is a cap that covers a tooth to restore its shape, strength and appearance. It is commonly used on teeth that are heavily filled, cracked, worn or have had root canal treatment.
 
@@ -796,7 +796,7 @@ A: Brush and floss normally, and attend regular check-ups. Avoid biting hard obj
 
 
 ## Dentures
-URL: https://milirclinic.com/pages/dentures/
+URL: https://www.milirclinic.com/pages/dentures/
 
 Dentures are removable appliances that replace missing teeth and the surrounding tissue. Complete dentures replace all teeth in a jaw, while partial dentures fill gaps when some natural teeth remain.
 
@@ -827,7 +827,7 @@ A: The dentist will advise you on this based on your mouth and the type of dentu
 
 
 ## Gum Surgeries
-URL: https://milirclinic.com/pages/gum-surgeries/
+URL: https://www.milirclinic.com/pages/gum-surgeries/
 
 Gum surgery covers procedures that treat gum disease or reshape gum tissue when cleaning alone is not enough. The dentist decides whether surgery is needed after examining your gums and, if required, taking X-rays.
 
@@ -858,7 +858,7 @@ A: Bleeding while brushing, swollen or tender gums and bad breath can be early s
 
 
 ## Pediatric Dental Procedures
-URL: https://milirclinic.com/pages/pediatric-dental-procedures/
+URL: https://www.milirclinic.com/pages/pediatric-dental-procedures/
 
 Pediatric dental procedures cover the care of children’s teeth and gums, from check-ups and prevention to treating decay. Children’s teeth and behaviour differ from adults’, so procedures are explained and paced with the child in mind.
 
@@ -889,7 +889,7 @@ A: Tell the clinic in advance so the visit can be paced and explained in a way t
 
 
 ## Biopsies
-URL: https://milirclinic.com/pages/biopsies/
+URL: https://www.milirclinic.com/pages/biopsies/
 
 An oral biopsy removes a small piece of tissue from the mouth so it can be examined under a microscope. It helps identify the cause of ulcers, patches or lumps that are persistent or unexplained.
 
@@ -920,7 +920,7 @@ A: Timing varies, so ask the clinic when you will receive the report.
 
 
 ## Histopathological Reports
-URL: https://milirclinic.com/pages/histopathological-reports/
+URL: https://www.milirclinic.com/pages/histopathological-reports/
 
 A histopathological report describes what is seen when a tissue sample is examined under a microscope. It helps the clinician confirm a diagnosis and plan treatment.
 
@@ -951,7 +951,7 @@ A: No. It is used when tissue needs to be examined to confirm a diagnosis.
 
 
 ## Impacted Tooth Procedures
-URL: https://milirclinic.com/pages/impacted-tooth-procedures/
+URL: https://www.milirclinic.com/pages/impacted-tooth-procedures/
 
 An impacted tooth is one that cannot fully emerge into its normal position, commonly a wisdom tooth. Treatment depends on whether it causes pain, infection or damages nearby teeth, and may involve surgical removal.
 
@@ -982,7 +982,7 @@ A: Swelling and soreness for a few days are common. You will be given aftercare 
 
 
 ## Jaw Fracture Management
-URL: https://milirclinic.com/pages/jaw-fracture-management/
+URL: https://www.milirclinic.com/pages/jaw-fracture-management/
 
 Jaw fracture management involves assessing an injured jaw, confirming the fracture with imaging and stabilising it so it can heal. Severe facial trauma, difficulty breathing or heavy bleeding needs emergency hospital care immediately.
 
@@ -1013,7 +1013,7 @@ A: Usually, yes. Imaging helps confirm the fracture and plan treatment.
 
 
 ## Digital X-Rays
-URL: https://milirclinic.com/pages/digital-x-rays/
+URL: https://www.milirclinic.com/pages/digital-x-rays/
 
 A digital X-ray captures an image of your teeth, roots and jawbone electronically, so the dentist can view it on a screen immediately. It helps diagnose problems that cannot be seen during a visual examination.
 
@@ -1044,7 +1044,7 @@ A: No. The dentist decides when imaging is necessary.
 
 
 ## Orthodontic Aligners
-URL: https://milirclinic.com/pages/orthodontic-aligners/
+URL: https://www.milirclinic.com/pages/orthodontic-aligners/
 
 Orthodontic aligners are clear, removable trays that gradually move teeth towards a planned position. A new set is worn in sequence, and treatment can take many months.
 
@@ -1077,7 +1077,7 @@ A: No. Some problems need other types of orthodontic treatment, and the dentist 
 
 
 # Guide: What to Expect at a First Dermatology Consultation
-URL: https://milirclinic.com/pages/seo/blog/first-dermatology-consultation/
+URL: https://www.milirclinic.com/pages/seo/blog/first-dermatology-consultation/
 Published: 2026-12-09
 
 At a first dermatology consultation the doctor listens to your concern, examines your skin, hair or nails, reviews your history and explains the options. Bringing a list of products and medicines you use makes the visit more useful.
@@ -1100,7 +1100,7 @@ Treatment plans differ between people, and results cannot be guaranteed. Ask que
 
 
 # Guide: Mouth Ulcers That Do Not Heal: When to Get Them Examined
-URL: https://milirclinic.com/pages/seo/blog/mouth-ulcer-not-healing/
+URL: https://www.milirclinic.com/pages/seo/blog/mouth-ulcer-not-healing/
 Published: 2026-12-09
 
 Most mouth ulcers heal within a couple of weeks. An ulcer, patch or lump that has not healed after about two to three weeks should be examined by a dentist or oral health professional.
@@ -1123,7 +1123,7 @@ A biopsy is a diagnostic step. It does not mean the lesion is cancer, and many a
 
 
 # Guide: Dental Implants: Questions to Ask Before You Decide
-URL: https://milirclinic.com/pages/seo/blog/dental-implant-questions/
+URL: https://www.milirclinic.com/pages/seo/blog/dental-implant-questions/
 Published: 2026-12-09
 
 Before choosing a dental implant, ask whether your bone and gums are suitable, how many stages are involved, how long healing takes, what the risks are and what care is needed afterwards.
@@ -1146,7 +1146,7 @@ Good brushing, cleaning between teeth and regular check-ups help protect implant
 
 
 # Guide: Laser Hair Reduction: What to Know Before Your First Session
-URL: https://milirclinic.com/pages/seo/blog/laser-hair-reduction-guide/
+URL: https://www.milirclinic.com/pages/seo/blog/laser-hair-reduction-guide/
 Published: 2026-12-09
 
 Laser hair reduction targets pigment in hair to slow growth over several sessions. Preparing the skin, avoiding sun exposure and discussing your medical history with the doctor are the key first steps.

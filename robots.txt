@@ -1,4 +1,4 @@
-# robots.txt for https://milirclinic.com
+# robots.txt for https://www.milirclinic.com
 # Search engines and AI crawlers are welcome to read all public pages.
 
 User-agent: *
@@ -77,4 +77,4 @@ User-agent: meta-externalagent
 Allow: /
 Disallow: /debug-pages.html
 
-Sitemap: https://milirclinic.com/sitemap.xml
+Sitemap: https://www.milirclinic.com/sitemap.xml
